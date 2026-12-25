@@ -22,7 +22,7 @@
 ## 새로 설치하는 경우
 
 ```sh
-./manage.py install
+./install.py
 ./manage.py status
 ```
 

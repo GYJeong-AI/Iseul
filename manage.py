@@ -64,11 +64,11 @@ def verify(folder):
             "gnome":meta["shell-version"],"nativeMovies":"dw-media" in files}
 
 
-def guard_idle():
+def guard_idle(*, check_extension=True):
     from gi.repository import Gio, GLib
     source=Gio.SettingsSchemaSource.get_default()
     schema=source.lookup("org.gnome.shell",True) if source else None
-    if schema:
+    if schema and check_extension:
         shell=Gio.Settings.new_full(schema,None,None)
         guard(EXT not in shell.get_strv("enabled-extensions"),"Disable only Iseul (Desktop Widgets Next) before switching its files.")
     if os.getenv("DBUS_SESSION_BUS_ADDRESS"):

@@ -12,7 +12,7 @@ Linux デスクトップで予定やタスク、天気をすぐに確認でき�
 
 **Linux · GNOME Shell 46–51** · ビルド済みパッケージには x86-64 と glibc 2.39 以上が必要です。sudo を使わずに実行してください。
 
-**インストール前の確認** · 必要なライブラリがあれば、コマンド 1 つでインストールできます。`./manage.py doctor` は不足を確認するだけです。不足分を別途インストールし、導入後に GNOME 拡張機能を有効にしてください。GitHub のソース ZIP はビルドが必要です。
+**かんたんインストール** · GNOME Shell とシステムの Python 3.10 以降が必要です。Linux 用のビルド済みパッケージを使い、sudo を付けずに実行してください。GitHub のソース ZIP は先にビルドします。
 
 ### 1. ダウンロード
 
@@ -27,18 +27,17 @@ sha256sum --check --ignore-missing SHA256SUMS
 ```sh
 tar -xf iseul-1.0.0-linux-x86_64.tar.xz
 cd iseul-1.0.0-linux-x86_64
-./manage.py verify
-./manage.py doctor
 ```
 
 ### 2. インストールと有効化
 
-初回は以下を実行します。先に設定を確認するには `./manage.py run` を実行し、インストール前に閉じます。**適用**すると既存の Next 設定に保存されます。
+設定画面と専用端末を閉じ、展開先で以下を実行します。新規インストールか更新かを自動判定し、必要なパッケージを表示します。**y** で続行し、Enter だけで中止できます。
 
 ```sh
-./manage.py install
-./manage.py status
+./install.py
 ```
+
+Ubuntu、Debian、Fedora、Arch Linux では不足分の導入時のみ sudo を使います。パッケージマネージャーから再度確認を求められることがあります。ほかの環境では依存パッケージを手動で用意してください。確認のみなら `./install.py check`、動画用プラグインも含める場合は `./install.py --media` を使います。
 
 **拡張機能 → Iseul** を有効にします。表示されない場合は作業を保存し、再ログインしてください。アプリ一覧から **Iseul** を開きます。v41 は切り替え前に無効にしてください。更新と削除のために展開したフォルダーを残してください。
 
@@ -116,11 +115,12 @@ GNOME 端末と Ptyxis で背景とタイトルバーの透明度を個別に調
 
 ## 更新と削除
 
-設定画面と専用端末を閉じ、Iseul を無効にします。展開先で必要なコマンドを **1 つだけ** 実行します。更新時は新パッケージを使用します。更新または復元後に再度有効にします。
+設定画面と専用端末を閉じ、展開先で必要なコマンドを 1 つ実行します。更新には新しいパッケージを使います。操作中は拡張機能を一時停止します。削除後も設定、データ、システムパッケージは残ります。
 
-- 更新 — `./manage.py update`
-- 前のビルドに戻す — `./manage.py rollback`
-- 削除 — `./manage.py remove`
+- 更新 — `./install.py update`
+- 前のビルドに戻す — `./install.py rollback`
+- 削除 — `./install.py remove`
+- 中断した処理を復旧 — `./install.py recover`
 
 ## ソースからビルド
 
@@ -132,8 +132,6 @@ GNOME 端末と Ptyxis で背景とタイトルバーの透明度を個別に調
 ```sh
 cargo fetch --locked --manifest-path planner/Cargo.toml
 python3 -B tools/build.py
-./manage.py verify
-./manage.py doctor
 ```
 
 ## プライバシー

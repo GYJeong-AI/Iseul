@@ -12,7 +12,7 @@ Put your calendar, tasks and weather right on your Linux desktop. Arrange seven 
 
 **Linux · GNOME Shell 46–51** · The prebuilt package requires x86-64 and glibc 2.39+. Run these commands as your desktop user, without sudo.
 
-**Before installing:** If you have the required libraries, one command installs the prebuilt package. `./manage.py doctor` checks them but does not install missing packages. Enable the GNOME extension separately. The GitHub source ZIP needs a build.
+**Quick install** · Use the Linux release archive with GNOME Shell and system Python 3.10+ already installed. GitHub’s source ZIP must be built first. Run the installer as your own user.
 
 ### 1. Download
 
@@ -27,18 +27,17 @@ Once the archive passes the checksum check, extract it and check your system.
 ```sh
 tar -xf iseul-1.0.0-linux-x86_64.tar.xz
 cd iseul-1.0.0-linux-x86_64
-./manage.py verify
-./manage.py doctor
 ```
 
 ### 2. Install and enable
 
-For a first install, run the commands below. To preview settings first, run `./manage.py run` and close the window before installing. **Apply** writes to your existing Next profile.
+Close Iseul settings and any dedicated terminals. Run the command below from the extracted folder. It detects a new install or update, checks dependencies and shows the plan. Enter **y** to proceed or press Enter to cancel.
 
 ```sh
-./manage.py install
-./manage.py status
+./install.py
 ```
+
+Ubuntu, Debian, Fedora and Arch Linux support automatic dependency installation. Only missing packages use sudo. Your package manager may ask for confirmation again. Other distributions require manual dependency installation. Use `./install.py check` to inspect the plan or `./install.py --media` to include common GStreamer plugins.
 
 Open **Extensions → Iseul** and turn it on. If missing, save your work, log out and back in. Then open **Iseul** from the app grid. Disable Desktop Widgets v41 before switching. Keep the extracted folder for updates and removal.
 
@@ -116,11 +115,12 @@ Preview shared settings, then adjust individual widgets. Use Ctrl+F to search an
 
 ## Update or remove
 
-Close Iseul settings and dedicated terminals, then disable Iseul. Run **one** command in the extracted folder. Use the new package for updates. Re-enable after updating or rolling back.
+Close Iseul settings and dedicated terminals. Run one command from the extracted folder. Use the new package for updates. The installer pauses Iseul if active. Removing it keeps your settings, data and system packages.
 
-- Update — `./manage.py update`
-- Restore previous build — `./manage.py rollback`
-- Remove — `./manage.py remove`
+- Update — `./install.py update`
+- Restore previous build — `./install.py rollback`
+- Remove — `./install.py remove`
+- Finish or undo an interrupted operation — `./install.py recover`
 
 ## Build from source
 
@@ -132,8 +132,6 @@ Install the runtime and build dependencies below. Run the commands from the repo
 ```sh
 cargo fetch --locked --manifest-path planner/Cargo.toml
 python3 -B tools/build.py
-./manage.py verify
-./manage.py doctor
 ```
 
 ## Privacy

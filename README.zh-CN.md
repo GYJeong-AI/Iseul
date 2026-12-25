@@ -12,7 +12,7 @@
 
 **Linux · GNOME Shell 46–51** · 预编译包需要 x86-64 和 glibc 2.39 或更高版本。请使用普通用户运行以下命令，无需 sudo。
 
-**安装前请确认** · 系统依赖齐全时，只需一条命令即可安装。`./manage.py doctor` 只检查依赖，缺少的包需要另行安装。安装后请手动启用 GNOME 扩展。GitHub 源码 ZIP 需要先构建。
+**快速安装** · 请先确认已安装 GNOME Shell 和系统 Python 3.10 或更高版本。使用 Linux 预编译包，无需在安装命令前加 sudo。GitHub 源码 ZIP 需要先构建。
 
 ### 1. 下载
 
@@ -27,18 +27,17 @@ sha256sum --check --ignore-missing SHA256SUMS
 ```sh
 tar -xf iseul-1.0.0-linux-x86_64.tar.xz
 cd iseul-1.0.0-linux-x86_64
-./manage.py verify
-./manage.py doctor
 ```
 
 ### 2. 安装并启用
 
-首次安装请执行以下命令。如需预览，先运行 `./manage.py run`，安装前关闭窗口。点击“应用”会写入现有 Next 配置。
+关闭 Iseul 设置窗口和专用终端，在解压目录运行以下命令。安装程序会自动判断是首次安装还是更新，并列出所需软件包。输入 **y** 继续，直接按回车取消。
 
 ```sh
-./manage.py install
-./manage.py status
+./install.py
 ```
+
+在 Ubuntu、Debian、Fedora 和 Arch Linux 上，仅安装缺失的软件包时才使用 sudo。包管理器可能会再次请求确认。其他发行版需手动安装依赖。仅检查请运行 `./install.py check`，如需常用视频插件，请运行 `./install.py --media`。
 
 在“扩展”中启用 **Iseul**。若未显示，请保存工作并重新登录。然后从应用列表打开 **Iseul**。切换前请停用旧版 v41 扩展。保留解压目录以便更新或卸载。
 
@@ -116,11 +115,12 @@ cd iseul-1.0.0-linux-x86_64
 
 ## 更新与卸载
 
-关闭设置和专用终端，停用 Iseul。在解压目录中只执行所需的**一条**命令。更新时使用新包。更新或回退后重新启用扩展。
+关闭设置和专用终端，在解压目录中执行所需的一条命令。更新时请使用新包。安装程序会暂时停用正在运行的扩展。卸载后保留设置、数据及系统软件包。
 
-- 更新 — `./manage.py update`
-- 恢复上一版本 — `./manage.py rollback`
-- 卸载 — `./manage.py remove`
+- 更新 — `./install.py update`
+- 恢复上一版本 — `./install.py rollback`
+- 卸载 — `./install.py remove`
+- 恢复中断的操作 — `./install.py recover`
 
 ## 从源码构建
 
@@ -132,8 +132,6 @@ cd iseul-1.0.0-linux-x86_64
 ```sh
 cargo fetch --locked --manifest-path planner/Cargo.toml
 python3 -B tools/build.py
-./manage.py verify
-./manage.py doctor
 ```
 
 ## 隐私

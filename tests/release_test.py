@@ -43,6 +43,7 @@ class ReleaseTests(unittest.TestCase):
             self.assertFalse((self.public / name).exists())
         self.assertEqual(release_inputs.fingerprint(ROOT),release_inputs.fingerprint(self.public))
         self.assertTrue((self.public / 'manage.py').stat().st_mode & 0o100)
+        self.assertTrue((self.public / 'install.py').stat().st_mode & 0o100)
 
     def test_refuse_changed_source_or_runtime(self):
         receipt = self.base / 'receipt'

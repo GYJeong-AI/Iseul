@@ -12,7 +12,7 @@
 
 **Linux · GNOME Shell 46–51** · 실행 패키지는 x86-64와 glibc 2.39 이상이 필요합니다. 아래 명령은 sudo 없이 일반 사용자로 실행하세요.
 
-**설치 전 확인** · 필수 라이브러리가 이미 설치되어 있다면 실행 패키지는 명령 한 번으로 설치할 수 있습니다. `./manage.py doctor`로 확인한 뒤 부족한 패키지만 따로 설치하세요. 설치 후 GNOME 확장을 직접 켜야 합니다. GitHub 소스 ZIP은 빌드가 필요합니다.
+**간편 설치** · GNOME Shell과 시스템 Python 3.10 이상이 설치된 환경에서 Linux 실행 패키지를 사용하세요. GitHub의 소스 ZIP은 먼저 빌드해야 합니다. 설치기에 sudo를 붙이지 마세요.
 
 ### 1. 다운로드
 
@@ -27,18 +27,17 @@ sha256sum --check --ignore-missing SHA256SUMS
 ```sh
 tar -xf iseul-1.0.0-linux-x86_64.tar.xz
 cd iseul-1.0.0-linux-x86_64
-./manage.py verify
-./manage.py doctor
 ```
 
 ### 2. 설치하고 켜기
 
-처음 설치할 때 아래 명령을 실행하세요. 먼저 둘러보려면 `./manage.py run`을 실행하고 설치 전에 창을 닫으세요. **적용**을 누르면 기존 Next 설정에 저장됩니다.
+이슬 설정창과 전용 터미널을 닫고 압축을 푼 폴더에서 아래 명령을 실행하세요. 설치기가 신규 설치와 업데이트를 구분하고 필요한 패키지를 보여줍니다. **y**를 입력하면 진행하고 Enter만 누르면 취소합니다.
 
 ```sh
-./manage.py install
-./manage.py status
+./install.py
 ```
+
+Ubuntu·Debian·Fedora·Arch Linux에서는 누락된 패키지를 설치할 때만 sudo를 사용합니다. 패키지 관리자가 한 번 더 승인을 요청할 수 있습니다. 다른 배포판에서는 필요한 패키지를 직접 설치하세요. 점검만 하려면 `./install.py check`, 기본 동영상 플러그인까지 설치하려면 `./install.py --media`를 사용하세요.
 
 확장 관리자에서 **Iseul**을 켜세요. 목록에 없으면 작업을 저장하고 다시 로그인하세요. 앱 목록에서 **Iseul**을 여세요. v41 사용자는 전환 전에 기존 확장을 꺼 주세요. 나중에 업데이트하거나 제거할 수 있도록 압축을 푼 폴더는 보관하세요.
 
@@ -116,11 +115,12 @@ GNOME 터미널과 Ptyxis에서 창 배경과 상단바의 투명도를 따로 �
 
 ## 업데이트 및 제거
 
-설정창과 이슬 전용 터미널을 닫고 이슬 확장을 끄세요. 압축을 푼 폴더에서 원하는 명령 **하나만** 실행하세요. 업데이트는 새 패키지에서 실행합니다. 업데이트나 복구 후 확장을 다시 켜세요.
+설정창과 전용 터미널을 닫은 뒤 압축을 푼 폴더에서 필요한 명령 하나를 실행하세요. 업데이트할 때는 새 패키지를 사용하세요. 실행 중인 이슬 확장은 작업 중 잠시 꺼집니다. 이슬을 제거해도 설정과 데이터, 시스템 패키지는 남습니다.
 
-- 업데이트 — `./manage.py update`
-- 이전 빌드로 복구 — `./manage.py rollback`
-- 제거 — `./manage.py remove`
+- 업데이트 — `./install.py update`
+- 이전 빌드로 복구 — `./install.py rollback`
+- 제거 — `./install.py remove`
+- 도중에 중단된 작업 복구 — `./install.py recover`
 
 ## 소스에서 빌드
 
@@ -132,8 +132,6 @@ GNOME 터미널과 Ptyxis에서 창 배경과 상단바의 투명도를 따로 �
 ```sh
 cargo fetch --locked --manifest-path planner/Cargo.toml
 python3 -B tools/build.py
-./manage.py verify
-./manage.py doctor
 ```
 
 ## 개인정보

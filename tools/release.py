@@ -20,7 +20,7 @@ from tools import release_inputs
 
 PRODUCT="iseul-"+json.loads((ROOT/"package.json").read_text())["version"]
 BUNDLE=PRODUCT+"-linux-"+platform.machine()
-BASE=("LICENSE","THIRD_PARTY_NOTICES.md","README.md","manage.py","doctor.py","portable.py")
+BASE=("LICENSE","THIRD_PARTY_NOTICES.md","README.md","install.py","manage.py","doctor.py","portable.py")
 SOURCES=("tsconfig.json","metadata.json","extension.js","prefs.js","package.json",".gitignore")
 TREES=("adapters","schemas","resources","platform","shell","studio","tools","tests")
 CARGO=release_inputs.CRATES
