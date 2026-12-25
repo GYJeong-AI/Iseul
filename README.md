@@ -12,6 +12,8 @@ Put your calendar, tasks and weather right on your Linux desktop. Arrange seven 
 
 **Linux · GNOME Shell 46–51** · The prebuilt package requires x86-64 and glibc 2.39+. Tested configurations vary. Run these commands as your desktop user, without sudo.
 
+**Before installing:** The prebuilt archive needs no compiler. It installs in one command if the required system libraries are present. `./manage.py doctor` checks them but does not install missing packages. Enable the GNOME extension separately. The GitHub source ZIP needs a build.
+
 ### 1. Download
 
 Open [Releases](https://github.com/GYJeong-AI/Iseul/releases) and save **iseul-1.0.0-linux-x86_64.tar.xz** and **SHA256SUMS** to the same folder. Open a terminal there. If the package is unavailable, [build from source](#build-from-source) instead.
@@ -44,33 +46,73 @@ Open **Extensions → Iseul** and turn it on. If missing, save your work, log ou
 
 Select any image to view it at full size.
 
-### Liquid Glass
-
-| Quick settings in dark mode | Calendar and notifications in light mode |
-|:---:|:---:|
-| [![Quick settings in dark mode](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) | [![Calendar and notifications in light mode](docs/screenshots/glass-date.png)](docs/screenshots/glass-date.png) |
-
-### Terminal
-
-| Ptyxis with Liquid Glass | Adjust the window and title bar opacity |
-|:---:|:---:|
-| [![Ptyxis with Liquid Glass](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![Adjust the window and title bar opacity](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
-
-### Widgets
-
-| Preview your layout | Customize the calendar |
-|:---:|:---:|
-| [![Preview your layout](docs/screenshots/home.png)](docs/screenshots/home.png) | [![Customize the calendar](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) |
-
-### Desktop
-
-| Position the dock | Choose a wallpaper |
-|:---:|:---:|
-| [![Position the dock](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![Choose a wallpaper](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) |
-
 Captured in an isolated GNOME 50.1 session with sample data.
 
-Choose widgets in the sidebar. Hold and drag a widget title to move it. Use **Ctrl+F** to find a setting and **Ctrl+S** to apply. The dock uses Ubuntu Dock or Dash to Dock. Firefox and terminal themes are optional.
+### 1. Classic and Liquid Glass
+
+Choose a material, then set the light or dark appearance separately. Preview the same layout before applying it.
+
+| Classic | Liquid Glass |
+|:---:|:---:|
+| [![Classic](docs/screenshots/classic.png)](docs/screenshots/classic.png) | [![Liquid Glass](docs/screenshots/home.png)](docs/screenshots/home.png) |
+
+### 2. Seven desktop widgets
+
+Pick from Calendar, Tasks, Weather, Storage, Favorites, Network and Music. Hold and drag a title to move a widget, or use the layout editor.
+
+| Calendar settings | Music controls |
+|:---:|:---:|
+| [![Calendar settings](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) | [![Music controls](docs/screenshots/page-music.png)](docs/screenshots/page-music.png) |
+
+### 3. Live system stats
+
+Follow CPU, RAM, GPU and VRAM usage in the top bar. The network widget shows transfer rates. GPU readings depend on your hardware and driver.
+
+| Top bar settings | Network widget |
+|:---:|:---:|
+| [![Top bar settings](docs/screenshots/page-topbar.png)](docs/screenshots/page-topbar.png) | [![Network widget](docs/screenshots/page-network.png)](docs/screenshots/page-network.png) |
+
+### 4. Dock, quick settings and notifications
+
+Adjust the existing Ubuntu Dock or Dash to Dock. Carry the same theme into quick settings, the calendar and notification banners.
+
+| Dock placement | Quick settings |
+|:---:|:---:|
+| [![Dock placement](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![Quick settings](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) |
+
+[View the calendar and notification panel](docs/screenshots/glass-date.png)
+
+### 5. Firefox themes
+
+Choose Opaque, Translucent or Glass for each profile. Close Firefox before applying or restoring the theme, then reopen it. Background blur depends on the compositor.
+
+| Firefox with Glass | Profile settings |
+|:---:|:---:|
+| [![Firefox with Glass](docs/screenshots/firefox-browser.png)](docs/screenshots/firefox-browser.png) | [![Profile settings](docs/screenshots/firefox-glass.png)](docs/screenshots/firefox-glass.png) |
+
+### 6. Terminal themes
+
+Adjust window and title bar transparency independently in supported GNOME Terminal and Ptyxis profiles. Terminal integration is optional.
+
+| Ptyxis with Liquid Glass | Window and title bar |
+|:---:|:---:|
+| [![Ptyxis with Liquid Glass](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![Window and title bar](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
+
+### 7. Photos, GIFs and video
+
+Choose a still or animated background and preview its framing. Video playback requires GStreamer and a decoder for the file format.
+
+| Photo positioning | Video playback test |
+|:---:|:---:|
+| [![Photo positioning](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) | [![Video playback test](docs/screenshots/playing.png)](docs/screenshots/playing.png) |
+
+### 8. Live preview and backups
+
+Preview shared settings, then adjust individual widgets. Use Ctrl+F to search and Ctrl+S to apply. Back up your settings before a major change.
+
+| Shared appearance | Data settings |
+|:---:|:---:|
+| [![Shared appearance](docs/screenshots/shared.png)](docs/screenshots/shared.png) | [![Data settings](docs/screenshots/data-page.png)](docs/screenshots/data-page.png) |
 
 ## Update or remove
 

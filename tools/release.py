@@ -42,8 +42,26 @@ def tree(source,target):
         if item.suffix not in ALLOWED:raise ValueError(f'Unknown input {item}')
         file(item,target/item.relative_to(source))
 
-SCREENSHOTS = ("desktop.png", "home.png", "page-calendar.png", "page-dock.png",
-               "glass-quick.png", "glass-date.png", "ptyxis.png", "page-terminal.png", "page-wallpaper.png")
+SCREENSHOTS = (
+    "desktop.png",
+    "glass-date.png",
+    "classic.png",
+    "home.png",
+    "page-calendar.png",
+    "page-music.png",
+    "page-topbar.png",
+    "page-network.png",
+    "page-dock.png",
+    "glass-quick.png",
+    "firefox-browser.png",
+    "firefox-glass.png",
+    "ptyxis.png",
+    "page-terminal.png",
+    "page-wallpaper.png",
+    "playing.png",
+    "shared.png",
+    "data-page.png",
+)
 
 TRANSLATIONS=("README.ko.md","README.ja.md","README.zh-CN.md")
 

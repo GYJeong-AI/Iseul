@@ -12,6 +12,8 @@
 
 **Linux · GNOME Shell 46–51** · 실행 패키지는 x86-64와 glibc 2.39 이상이 필요합니다. 환경별 검증 범위가 다릅니다. 아래 명령은 sudo 없이 일반 사용자로 실행하세요.
 
+**설치 전 확인** · 실행 패키지는 컴파일할 필요가 없습니다. 필수 라이브러리가 갖춰져 있으면 명령 한 번으로 설치됩니다. `./manage.py doctor`는 누락된 패키지를 확인만 하므로 필요한 경우 별도로 설치하세요. 설치 후 GNOME 확장을 직접 켜야 합니다. GitHub 소스 ZIP은 빌드가 필요합니다.
+
 ### 1. 다운로드
 
 [Releases](https://github.com/GYJeong-AI/Iseul/releases)에서 **iseul-1.0.0-linux-x86_64.tar.xz**와 **SHA256SUMS**를 같은 폴더에 받고 그곳에서 터미널을 여세요. 실행 파일이 아직 없다면 [소스에서 빌드](#소스에서-빌드)를 따라가세요.
@@ -44,33 +46,73 @@ cd iseul-1.0.0-linux-x86_64
 
 이미지를 누르면 원본 크기로 볼 수 있습니다.
 
-### 리퀴드 글래스
-
-| 다크 모드의 빠른 설정 | 라이트 모드의 달력과 알림 |
-|:---:|:---:|
-| [![다크 모드의 빠른 설정](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) | [![라이트 모드의 달력과 알림](docs/screenshots/glass-date.png)](docs/screenshots/glass-date.png) |
-
-### 터미널
-
-| 리퀴드 글래스를 적용한 Ptyxis | 창과 상단바 투명도 조절 |
-|:---:|:---:|
-| [![리퀴드 글래스를 적용한 Ptyxis](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![창과 상단바 투명도 조절](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
-
-### 위젯
-
-| 위젯 배치 미리보기 | 달력 세부 설정 |
-|:---:|:---:|
-| [![위젯 배치 미리보기](docs/screenshots/home.png)](docs/screenshots/home.png) | [![달력 세부 설정](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) |
-
-### 바탕화면
-
-| 독 위치 설정 | 배경화면 선택 |
-|:---:|:---:|
-| [![독 위치 설정](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![배경화면 선택](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) |
-
 GNOME 50.1 격리 환경에서 예시 데이터로 촬영했습니다.
 
-사이드바에서 위젯을 켜고 바탕화면에서 제목을 길게 눌러 옮기세요. **Ctrl+F**로 설정을 찾고 **Ctrl+S**로 적용하세요. 독은 Ubuntu Dock이나 Dash to Dock을 사용합니다. Firefox와 터미널 테마는 선택 사항입니다.
+### 1. 클래식과 리퀴드 글래스
+
+테마와 화면 밝기를 따로 선택할 수 있습니다. 같은 배치에서 두 테마를 비교한 뒤 적용하세요.
+
+| 클래식 | 리퀴드 글래스 |
+|:---:|:---:|
+| [![클래식](docs/screenshots/classic.png)](docs/screenshots/classic.png) | [![리퀴드 글래스](docs/screenshots/home.png)](docs/screenshots/home.png) |
+
+### 2. 바탕화면 위젯 7종
+
+달력, 할 일, 날씨, 저장공간, 즐겨찾기, 네트워크, 음악 중 필요한 위젯만 켜세요. 제목을 길게 눌러 옮기거나 배치 편집 화면에서 정리할 수 있습니다.
+
+| 달력 설정 | 음악 재생 위젯 |
+|:---:|:---:|
+| [![달력 설정](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) | [![음악 재생 위젯](docs/screenshots/page-music.png)](docs/screenshots/page-music.png) |
+
+### 3. 상단바 실시간 모니터링
+
+상단바에서 CPU·RAM·GPU·VRAM 사용량을, 네트워크 위젯에서 전송 속도를 확인하세요. GPU 정보는 장치와 드라이버가 지원할 때 표시됩니다.
+
+| 상단바 설정 | 네트워크 위젯 |
+|:---:|:---:|
+| [![상단바 설정](docs/screenshots/page-topbar.png)](docs/screenshots/page-topbar.png) | [![네트워크 위젯](docs/screenshots/page-network.png)](docs/screenshots/page-network.png) |
+
+### 4. 독과 빠른 설정, 알림
+
+Ubuntu Dock이나 Dash to Dock의 위치를 조정하세요. 빠른 설정과 달력, 알림 배너에도 같은 테마가 적용됩니다.
+
+| 독 위치 설정 | 빠른 설정 |
+|:---:|:---:|
+| [![독 위치 설정](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![빠른 설정](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) |
+
+[달력과 알림 패널 보기](docs/screenshots/glass-date.png)
+
+### 5. Firefox 테마
+
+프로필마다 불투명·반투명·유리 중에서 선택하세요. 테마를 적용하거나 복원할 때는 Firefox를 종료한 뒤 작업하고 다시 여세요. 배경 흐림은 그래픽 환경에 따라 달라집니다.
+
+| 유리 테마를 적용한 Firefox | 프로필별 테마 설정 |
+|:---:|:---:|
+| [![유리 테마를 적용한 Firefox](docs/screenshots/firefox-browser.png)](docs/screenshots/firefox-browser.png) | [![프로필별 테마 설정](docs/screenshots/firefox-glass.png)](docs/screenshots/firefox-glass.png) |
+
+### 6. 터미널 테마
+
+GNOME 터미널과 Ptyxis에서 창 배경과 상단바의 투명도를 따로 조절할 수 있습니다. 원하는 경우에만 터미널을 연동하세요.
+
+| 리퀴드 글래스를 적용한 Ptyxis | 창과 상단바 설정 |
+|:---:|:---:|
+| [![리퀴드 글래스를 적용한 Ptyxis](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![창과 상단바 설정](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
+
+### 7. 사진·GIF·동영상 배경화면
+
+사진이나 움직이는 배경을 선택하고 화면에 맞게 배치하세요. 동영상 재생에는 GStreamer와 파일 형식에 맞는 디코더가 필요합니다.
+
+| 사진 위치 조절 | 동영상 재생 테스트 |
+|:---:|:---:|
+| [![사진 위치 조절](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) | [![동영상 재생 테스트](docs/screenshots/playing.png)](docs/screenshots/playing.png) |
+
+### 8. 실시간 미리보기와 백업
+
+공통 외관을 미리 보고 위젯별로 세부 설정을 조정하세요. Ctrl+F로 검색하고 Ctrl+S로 적용합니다. 설정을 크게 바꾸기 전에는 백업을 저장해 두세요.
+
+| 공통 외관 | 데이터 관리 |
+|:---:|:---:|
+| [![공통 외관](docs/screenshots/shared.png)](docs/screenshots/shared.png) | [![데이터 관리](docs/screenshots/data-page.png)](docs/screenshots/data-page.png) |
 
 ## 업데이트 및 제거
 

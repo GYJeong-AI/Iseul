@@ -12,6 +12,8 @@
 
 **Linux · GNOME Shell 46–51** · 预编译包需要 x86-64 和 glibc 2.39 或更高版本。各环境的测试范围不同。请使用普通用户运行以下命令，无需 sudo。
 
+**安装前请确认** · 预编译包无需编译。系统依赖齐全时，只需一条命令即可安装。`./manage.py doctor` 只检查依赖，缺少的包需要另行安装。安装后请手动启用 GNOME 扩展。GitHub 源码 ZIP 需要先构建。
+
 ### 1. 下载
 
 从 [Releases](https://github.com/GYJeong-AI/Iseul/releases) 下载 **iseul-1.0.0-linux-x86_64.tar.xz** 和 **SHA256SUMS** 到同一文件夹，在该目录打开终端。如果尚未发布安装包，请[从源码构建](#从源码构建)。
@@ -44,33 +46,73 @@ cd iseul-1.0.0-linux-x86_64
 
 点击图片可查看原图。
 
-### 液态玻璃
-
-| 深色模式下的快捷设置 | 浅色模式下的日历与通知 |
-|:---:|:---:|
-| [![深色模式下的快捷设置](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) | [![浅色模式下的日历与通知](docs/screenshots/glass-date.png)](docs/screenshots/glass-date.png) |
-
-### 终端
-
-| 应用液态玻璃的 Ptyxis | 调整窗口与标题栏的透明度 |
-|:---:|:---:|
-| [![应用液态玻璃的 Ptyxis](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![调整窗口与标题栏的透明度](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
-
-### 小组件
-
-| 预览布局 | 自定义日历 |
-|:---:|:---:|
-| [![预览布局](docs/screenshots/home.png)](docs/screenshots/home.png) | [![自定义日历](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) |
-
-### 桌面
-
-| 设置程序坞位置 | 选择壁纸 |
-|:---:|:---:|
-| [![设置程序坞位置](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![选择壁纸](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) |
-
 在隔离的 GNOME 50.1 环境中使用示例数据截取。
 
-在侧栏选择小组件，长按并拖动标题来移动。用 **Ctrl+F** 搜索设置，按 **Ctrl+S** 应用。程序坞依赖 Ubuntu Dock 或 Dash to Dock。Firefox 和终端主题可选。
+### 1. 经典与液态玻璃
+
+主题和浅色、深色模式可以单独设置。在同一布局中对比效果后再应用。
+
+| 经典 | 液态玻璃 |
+|:---:|:---:|
+| [![经典](docs/screenshots/classic.png)](docs/screenshots/classic.png) | [![液态玻璃](docs/screenshots/home.png)](docs/screenshots/home.png) |
+
+### 2. 7 种桌面小组件
+
+按需启用日历、待办事项、天气、存储、收藏夹、网络和音乐。长按并拖动标题，或使用布局编辑器调整位置。
+
+| 日历设置 | 音乐播放器 |
+|:---:|:---:|
+| [![日历设置](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) | [![音乐播放器](docs/screenshots/page-music.png)](docs/screenshots/page-music.png) |
+
+### 3. 实时系统监控
+
+在顶栏查看 CPU、RAM、GPU 和显存使用率，在网络小组件查看传输速度。GPU 数据取决于硬件和驱动支持。
+
+| 顶栏设置 | 网络小组件 |
+|:---:|:---:|
+| [![顶栏设置](docs/screenshots/page-topbar.png)](docs/screenshots/page-topbar.png) | [![网络小组件](docs/screenshots/page-network.png)](docs/screenshots/page-network.png) |
+
+### 4. 程序坞、快捷设置与通知
+
+调整 Ubuntu Dock 或 Dash to Dock 的位置。快捷设置、日历和通知横幅也会采用相同主题。
+
+| 程序坞位置 | 快捷设置 |
+|:---:|:---:|
+| [![程序坞位置](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![快捷设置](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) |
+
+[查看日历和通知面板](docs/screenshots/glass-date.png)
+
+### 5. Firefox 主题
+
+为不同配置文件选择不透明、半透明或玻璃效果。应用或还原主题前请关闭 Firefox，完成后重新打开。背景模糊效果取决于图形环境。
+
+| 玻璃主题下的 Firefox | 配置文件设置 |
+|:---:|:---:|
+| [![玻璃主题下的 Firefox](docs/screenshots/firefox-browser.png)](docs/screenshots/firefox-browser.png) | [![配置文件设置](docs/screenshots/firefox-glass.png)](docs/screenshots/firefox-glass.png) |
+
+### 6. 终端主题
+
+可分别调整 GNOME 终端和 Ptyxis 的窗口背景及标题栏透明度。终端集成可按需启用。
+
+| 液态玻璃下的 Ptyxis | 窗口与标题栏 |
+|:---:|:---:|
+| [![液态玻璃下的 Ptyxis](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![窗口与标题栏](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
+
+### 7. 照片、GIF 与视频壁纸
+
+选择静态或动态壁纸，预览画面位置。视频播放需要 GStreamer 和对应格式的解码器。
+
+| 照片位置 | 视频播放测试 |
+|:---:|:---:|
+| [![照片位置](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) | [![视频播放测试](docs/screenshots/playing.png)](docs/screenshots/playing.png) |
+
+### 8. 实时预览与备份
+
+先预览通用外观，再单独调整每个小组件。按 Ctrl+F 搜索，按 Ctrl+S 应用。进行较大更改前请备份设置。
+
+| 通用外观 | 数据管理 |
+|:---:|:---:|
+| [![通用外观](docs/screenshots/shared.png)](docs/screenshots/shared.png) | [![数据管理](docs/screenshots/data-page.png)](docs/screenshots/data-page.png) |
 
 ## 更新与卸载
 
