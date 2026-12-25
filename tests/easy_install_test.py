@@ -66,6 +66,39 @@ class EasyInstall(unittest.TestCase):
         self.scenario('y',fail=True)
         self.scenario('y',still_missing=True)
 
+    def test_pause_preserves_order_on_error_and_other_changes(self):
+        from unittest.mock import Mock
+        order = ['other',manage.EXT,'later']
+        settings = Mock()
+        settings.get_strv.side_effect = lambda key: order[:]
+        def write(key, items):
+            self.assertEqual(key,'enabled-extensions')
+            order[:] = items
+            return True
+        settings.set_strv.side_effect = write
+        manager = Mock()
+        manager.target.exists.return_value = True
+        with patch.object(install,'shell_state',side_effect=[1,2,1]):
+            with self.assertRaisesRegex(RuntimeError,'swap failed'):
+                with install.pause_extension(manager, settings):
+                    self.assertEqual(order,['other','later'])
+                    order.append('new')
+                    raise RuntimeError('swap failed')
+            self.assertEqual(order,['other',manage.EXT,'later','new'])
+            order.remove(manage.EXT)
+            with install.pause_extension(manager, settings):
+                pass
+            self.assertEqual(settings.set_strv.call_count,2)
+
+    def test_unknown_state_aborts_before_pause(self):
+        from unittest.mock import Mock
+        settings = Mock()
+        settings.get_strv.return_value = [manage.EXT]
+        with patch.object(install,'shell_state',return_value=None), self.assertRaises(ValueError):
+            with install.pause_extension(Mock(),settings):
+                self.fail('must not replace files')
+        settings.set_strv.assert_not_called()
+
     def test_real_user_lifecycle(self):
         with tempfile.TemporaryDirectory() as folder:
             data=Path(folder)/'data'

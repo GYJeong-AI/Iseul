@@ -231,12 +231,19 @@ class Deployer:
         syncdir(self.repo)
         return {"action":status,"current":self.current()}
 
-    def switch(self,action,source=DEFAULT,release=None):
+    def switch(self,action,source=DEFAULT,release=None,*,pause=None):
         guard(action in ("install","update","rollback","remove","recover"),"Unknown action")
-        with self.locked():
-            guard_idle()
+        with self.locked(), contextlib.ExitStack() as stack:
+            def before_swap(current):
+                if pause:
+                    stack.enter_context(pause(current))
+                    guard_idle()
+
+            guard_idle(check_extension=pause is None)
             self.check_entry()
-            if action=="recover": return self.recover()
+            if action=="recover":
+                before_swap(self.current())
+                return self.recover()
             guard(not self.journal.exists() and not self.journal.is_symlink(),"Run recover first.")
             current=self.current()
             if action=="rollback":
@@ -263,6 +270,7 @@ class Deployer:
                     guard(verify(stage)==wanted,"Build changed during installation")
                 guard(self.current()==current,"Installed files changed during preflight")
                 self.check_entry()
+                before_swap(current)
                 atomic(self.journal,json.dumps(tx).encode())
                 try:
                     if current:

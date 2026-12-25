@@ -1,6 +1,7 @@
 #!/usr/bin/python3
 """Interactive user installer for an extracted Iseul build."""
 import argparse
+from contextlib import contextmanager
 import os
 from pathlib import Path
 import platform
@@ -8,6 +9,7 @@ import shlex
 import subprocess
 import sys
 import tempfile
+import time
 
 sys.dont_write_bytecode = True
 import manage
@@ -83,27 +85,74 @@ def confirm(message):
         return False
 
 
-def change(manager, action, before, source):
-    # Never disable the old v41 extension. Only pause an enabled Iseul.
+def shell_state():
+    # Match Studio's GetExtensionInfo query. This works without the separate
+    # Extensions application and does not parse localized command output.
+    from gi.repository import Gio, GLib
+    try:
+        bus = Gio.bus_get_sync(Gio.BusType.SESSION,None)
+        info = bus.call_sync('org.gnome.Shell','/org/gnome/Shell',
+                             'org.gnome.Shell.Extensions','GetExtensionInfo',
+                             GLib.Variant('(s)',(manage.EXT,)),GLib.VariantType.new('(a{sv})'),
+                             Gio.DBusCallFlags.NO_AUTO_START,2000,None).unpack()[0]
+        return int(info.get('state',99))
+    except GLib.Error:
+        return None
+
+
+def wait_state(active):
+    expected = (1,) if active else (2,6)
+    deadline = time.monotonic()+5
+    while shell_state() not in expected:
+        if time.monotonic() >= deadline:
+            raise RuntimeError('Cannot confirm Iseul state. Check Extensions and log in again.')
+        time.sleep(.1)
+
+
+@contextmanager
+def pause_extension(manager, settings):
+    # Only edit our UUID. The enable CLI would append it after other extensions.
     from gi.repository import Gio
-    manage.guard_idle(check_extension=False)
+    key = 'enabled-extensions'
+    original = list(settings.get_strv(key)) if settings else []
+    if manage.EXT not in original:
+        yield
+        return
+
+    def write(items):
+        manage.guard(settings.set_strv(key, items), 'Cannot change GNOME extension settings.')
+        Gio.Settings.sync()
+
+    state = shell_state()
+    manage.guard(state in (1,2,3,4,6,99), 'Cannot inspect a stable Iseul state. Retry or disable it in Extensions.')
+    active = state == 1
+    index = original.index(manage.EXT)
+    try:
+        write([uuid for uuid in original if uuid != manage.EXT])
+        if active:
+            wait_state(False)
+        yield
+    finally:
+        if manager.target.exists():
+            current = list(settings.get_strv(key))
+            if manage.EXT not in current:
+                current.insert(index, manage.EXT)
+                write(current)
+            if active:
+                wait_state(True)
+
+
+def change(manager, action, before, source):
+    from gi.repository import Gio
     schemas = Gio.SettingsSchemaSource.get_default()
     schema = schemas and schemas.lookup('org.gnome.shell', True)
     settings = Gio.Settings.new_full(schema, None, None) if schema else None
-    enabled = settings and manage.EXT in settings.get_strv('enabled-extensions')
-    def toggle(operation):
-        subprocess.run(['/usr/bin/gnome-extensions',operation,manage.EXT],check=True,timeout=20)
-    manage.guard(manager.current()==before, 'Installation changed. Run again.')
-    paused = False
-    try:
-        if enabled:
-            toggle('disable')
-            paused = True
-        result = manager.switch(action,source)
-    finally:
-        if paused and manager.target.exists():
-            toggle('enable')
-    return result
+
+    def pause(current):
+        manage.guard(current == before, 'Installation changed. Run again.')
+        return pause_extension(manager, settings)
+
+    return manager.switch(action,source,pause=pause)
 
 
 def main():
