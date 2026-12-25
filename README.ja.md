@@ -1,6 +1,6 @@
 [![English](docs/images/language-en-idle.svg)](README.md) [![한국어](docs/images/language-ko-idle.svg)](README.ko.md) [![日本語](docs/images/language-ja-active.svg)](README.ja.md) [![简体中文](docs/images/language-zh-CN-idle.svg)](README.zh-CN.md)
 
-# <img src="resources/iseul.png" width="46" alt=""> Iseul — macOS と iOS に着想を得た GNOME テーマ
+# <img src="resources/iseul.png" width="46" alt=""> Iseul — GNOME 用 macOS・iOS テーマ
 
 Linux デスクトップで予定やタスク、天気をすぐに確認できます。7 種類のウィジェットを配置し、クラシックとリキッドグラスを適用前にプレビューできます。
 
@@ -42,9 +42,31 @@ cd iseul-1.0.0-linux-x86_64
 
 ## スクリーンショット
 
-| 配置 | カレンダー | ドック |
-|:---:|:---:|:---:|
-| ![配置](docs/screenshots/home.png) | ![カレンダー](docs/screenshots/page-calendar.png) | ![ドック](docs/screenshots/page-dock.png) |
+画像をクリックすると原寸で表示できます。
+
+### リキッドグラス
+
+| ダークモードのクイック設定 | ライトモードのカレンダーと通知 |
+|:---:|:---:|
+| [![ダークモードのクイック設定](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) | [![ライトモードのカレンダーと通知](docs/screenshots/glass-date.png)](docs/screenshots/glass-date.png) |
+
+### 端末
+
+| リキッドグラスを適用した Ptyxis | ウィンドウとタイトルバーの透明度調整 |
+|:---:|:---:|
+| [![リキッドグラスを適用した Ptyxis](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![ウィンドウとタイトルバーの透明度調整](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
+
+### ウィジェット
+
+| 配置のプレビュー | カレンダーの設定 |
+|:---:|:---:|
+| [![配置のプレビュー](docs/screenshots/home.png)](docs/screenshots/home.png) | [![カレンダーの設定](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) |
+
+### デスクトップ
+
+| ドックの位置 | 壁紙の選択 |
+|:---:|:---:|
+| [![ドックの位置](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![壁紙の選択](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) |
 
 GNOME 50.1 の隔離環境でサンプルデータを使って撮影しました。
 

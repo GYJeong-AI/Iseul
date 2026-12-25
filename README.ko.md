@@ -1,6 +1,6 @@
 [![English](docs/images/language-en-idle.svg)](README.md) [![한국어](docs/images/language-ko-active.svg)](README.ko.md) [![日本語](docs/images/language-ja-idle.svg)](README.ja.md) [![简体中文](docs/images/language-zh-CN-idle.svg)](README.zh-CN.md)
 
-# <img src="resources/iseul.png" width="46" alt=""> 이슬(Iseul) — macOS·iOS 스타일의 GNOME 테마
+# <img src="resources/iseul.png" width="46" alt=""> 이슬(Iseul) — macOS·iOS GNOME 테마
 
 리눅스 바탕화면에서 달력과 할 일, 날씨를 한눈에 확인하세요. 위젯 7개를 원하는 곳에 배치하고 클래식과 리퀴드 글래스 테마를 미리 볼 수 있습니다.
 
@@ -42,9 +42,31 @@ cd iseul-1.0.0-linux-x86_64
 
 ## 화면 미리보기
 
-| 배치 | 달력 | 독 |
-|:---:|:---:|:---:|
-| ![배치](docs/screenshots/home.png) | ![달력](docs/screenshots/page-calendar.png) | ![독](docs/screenshots/page-dock.png) |
+이미지를 누르면 원본 크기로 볼 수 있습니다.
+
+### 리퀴드 글래스
+
+| 다크 모드의 빠른 설정 | 라이트 모드의 달력과 알림 |
+|:---:|:---:|
+| [![다크 모드의 빠른 설정](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) | [![라이트 모드의 달력과 알림](docs/screenshots/glass-date.png)](docs/screenshots/glass-date.png) |
+
+### 터미널
+
+| 리퀴드 글래스를 적용한 Ptyxis | 창과 상단바 투명도 조절 |
+|:---:|:---:|
+| [![리퀴드 글래스를 적용한 Ptyxis](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![창과 상단바 투명도 조절](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
+
+### 위젯
+
+| 위젯 배치 미리보기 | 달력 세부 설정 |
+|:---:|:---:|
+| [![위젯 배치 미리보기](docs/screenshots/home.png)](docs/screenshots/home.png) | [![달력 세부 설정](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) |
+
+### 바탕화면
+
+| 독 위치 설정 | 배경화면 선택 |
+|:---:|:---:|
+| [![독 위치 설정](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![배경화면 선택](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) |
 
 GNOME 50.1 격리 환경에서 예시 데이터로 촬영했습니다.
 

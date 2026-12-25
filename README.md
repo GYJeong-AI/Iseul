@@ -1,6 +1,6 @@
 [![English](docs/images/language-en-active.svg)](README.md) [![한국어](docs/images/language-ko-idle.svg)](README.ko.md) [![日本語](docs/images/language-ja-idle.svg)](README.ja.md) [![简体中文](docs/images/language-zh-CN-idle.svg)](README.zh-CN.md)
 
-# <img src="resources/iseul.png" width="46" alt=""> Iseul — macOS & iOS-inspired themes for GNOME
+# <img src="resources/iseul.png" width="46" alt=""> Iseul — macOS & iOS themes for GNOME
 
 Put your calendar, tasks and weather right on your Linux desktop. Arrange seven widgets and preview Classic or Liquid Glass before you apply changes.
 
@@ -42,9 +42,31 @@ Open **Extensions → Iseul** and turn it on. If missing, save your work, log ou
 
 ## Screenshots
 
-| Layout | Calendar | Dock |
-|:---:|:---:|:---:|
-| ![Layout](docs/screenshots/home.png) | ![Calendar](docs/screenshots/page-calendar.png) | ![Dock](docs/screenshots/page-dock.png) |
+Select any image to view it at full size.
+
+### Liquid Glass
+
+| Quick settings in dark mode | Calendar and notifications in light mode |
+|:---:|:---:|
+| [![Quick settings in dark mode](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) | [![Calendar and notifications in light mode](docs/screenshots/glass-date.png)](docs/screenshots/glass-date.png) |
+
+### Terminal
+
+| Ptyxis with Liquid Glass | Adjust the window and title bar opacity |
+|:---:|:---:|
+| [![Ptyxis with Liquid Glass](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![Adjust the window and title bar opacity](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
+
+### Widgets
+
+| Preview your layout | Customize the calendar |
+|:---:|:---:|
+| [![Preview your layout](docs/screenshots/home.png)](docs/screenshots/home.png) | [![Customize the calendar](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) |
+
+### Desktop
+
+| Position the dock | Choose a wallpaper |
+|:---:|:---:|
+| [![Position the dock](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![Choose a wallpaper](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) |
 
 Captured in an isolated GNOME 50.1 session with sample data.
 

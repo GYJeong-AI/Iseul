@@ -1,6 +1,6 @@
 [![English](docs/images/language-en-idle.svg)](README.md) [![한국어](docs/images/language-ko-idle.svg)](README.ko.md) [![日本語](docs/images/language-ja-idle.svg)](README.ja.md) [![简体中文](docs/images/language-zh-CN-active.svg)](README.zh-CN.md)
 
-# <img src="resources/iseul.png" width="46" alt=""> Iseul — 灵感源自 macOS 和 iOS 的 GNOME 主题
+# <img src="resources/iseul.png" width="46" alt=""> Iseul — GNOME 的 macOS 与 iOS 主题
 
 在 Linux 桌面上查看日历、待办事项和天气。自由摆放 7 种小组件，在应用前预览经典或液态玻璃主题。
 
@@ -42,9 +42,31 @@ cd iseul-1.0.0-linux-x86_64
 
 ## 界面预览
 
-| 布局 | 日历 | 程序坞 |
-|:---:|:---:|:---:|
-| ![布局](docs/screenshots/home.png) | ![日历](docs/screenshots/page-calendar.png) | ![程序坞](docs/screenshots/page-dock.png) |
+点击图片可查看原图。
+
+### 液态玻璃
+
+| 深色模式下的快捷设置 | 浅色模式下的日历与通知 |
+|:---:|:---:|
+| [![深色模式下的快捷设置](docs/screenshots/glass-quick.png)](docs/screenshots/glass-quick.png) | [![浅色模式下的日历与通知](docs/screenshots/glass-date.png)](docs/screenshots/glass-date.png) |
+
+### 终端
+
+| 应用液态玻璃的 Ptyxis | 调整窗口与标题栏的透明度 |
+|:---:|:---:|
+| [![应用液态玻璃的 Ptyxis](docs/screenshots/ptyxis.png)](docs/screenshots/ptyxis.png) | [![调整窗口与标题栏的透明度](docs/screenshots/page-terminal.png)](docs/screenshots/page-terminal.png) |
+
+### 小组件
+
+| 预览布局 | 自定义日历 |
+|:---:|:---:|
+| [![预览布局](docs/screenshots/home.png)](docs/screenshots/home.png) | [![自定义日历](docs/screenshots/page-calendar.png)](docs/screenshots/page-calendar.png) |
+
+### 桌面
+
+| 设置程序坞位置 | 选择壁纸 |
+|:---:|:---:|
+| [![设置程序坞位置](docs/screenshots/page-dock.png)](docs/screenshots/page-dock.png) | [![选择壁纸](docs/screenshots/page-wallpaper.png)](docs/screenshots/page-wallpaper.png) |
 
 在隔离的 GNOME 50.1 环境中使用示例数据截取。
 
