@@ -1,0 +1,8 @@
+{
+  "uuid": "desktop-widgets-next@local",
+  "name": "Iseul",
+  "description": "Personalize your desktop with widgets, wallpapers, glass effects, and terminal and Firefox themes.",
+  "shell-version": ["46","47","48","49","50","51"],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.desktop-widgets-next"
+}

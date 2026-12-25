@@ -1,0 +1,457 @@
+/* Only active while the optional Desktop Widgets chrome is enabled. */
+#panel.dwn-panel { background-color: transparent; box-shadow: none; }
+#panel.dwn-panel .panel-button { -natural-hpadding: 6px; -minimum-hpadding: 3px; padding: 0 6px; background-color: transparent; box-shadow: none; border: 0; }
+#panel.dwn-panel .panel-button:hover { background-color: rgba(255,255,255,0.12); border-radius: 12px; }
+#panel.dwn-panel .clock-display { background-color: transparent; box-shadow: none; }
+.dwn-chrome-light .popup-menu-content { color: #202530; background-color: rgba(244,247,252,0.96); border-radius: 20px; }
+.dwn-chrome-dark .popup-menu-content { color: #ffffff; background-color: rgba(35,40,52,0.96); border-radius: 20px; }
+
+/* Scoped Control Centre styling: native controls and their signals stay intact. */
+.dwn-popover { -arrow-base:0px; -arrow-rise:0px; -arrow-border-width:0px; -arrow-background-color:transparent; -arrow-border-color:transparent; -arrow-box-shadow:none; }
+.dwn-popover .popup-menu-content { border-radius:26px; padding:16px; border:0; box-shadow:0 10px 32px 0 rgba(0,0,0,.20); }
+/* Panel popovers already have a translucent backing. An exterior shadow
+ * on the inner box darkens the app outside that backing like a second card. */
+.dwn-popover.panel-menu .popup-menu-content { box-shadow:none; }
+.dwn-popover.dwn-chrome-light .popup-menu-content { background-color:rgba(246,249,255,.20); color:#202530; }
+.dwn-popover.dwn-chrome-dark .popup-menu-content { background-color:rgba(24,29,40,.20); color:#f4f7fc; }
+.dwn-popover .popup-menu-item { border-radius:14px; padding:10px 12px; }
+.dwn-popover.dwn-chrome-light .popup-menu-item { color:#202530; }
+.dwn-popover.dwn-chrome-dark .popup-menu-item { color:#f4f7fc; }
+.dwn-popover.dwn-chrome-light .popup-menu-item:focus, .dwn-popover.dwn-chrome-light .popup-menu-item:hover { background-color:rgba(24,48,72,.08); }
+.dwn-popover.dwn-chrome-dark .popup-menu-item:focus, .dwn-popover.dwn-chrome-dark .popup-menu-item:hover { background-color:rgba(255,255,255,.10); }
+.dwn-popover .quick-settings-grid { spacing-rows:10px; spacing-columns:10px; }
+.dwn-popover .quick-toggle { border-radius:20px; padding:12px; min-height:44px; border:0; box-shadow:none; }
+.dwn-popover.dwn-chrome-light .quick-toggle { color:#202530; background-color:rgba(255,255,255,.52); }
+.dwn-popover.dwn-chrome-dark .quick-toggle { color:#f4f7fc; background-color:rgba(255,255,255,.09); }
+.dwn-popover .quick-toggle:checked, .dwn-popover .quick-toggle:checked:hover, .dwn-popover .quick-toggle:checked:focus { color:#ffffff; background-color:#0962cd; }
+.dwn-popover .quick-toggle-title { font-weight:500; }
+.dwn-popover.dwn-chrome-light .quick-toggle-subtitle { color:rgba(32,37,48,.72); }
+.dwn-popover.dwn-chrome-dark .quick-toggle-subtitle { color:rgba(244,247,252,.72); }
+.dwn-popover .quick-toggle-arrow, .dwn-popover .quick-toggle-menu-button { border-radius:16px; border:0; }
+.dwn-popover.dwn-chrome-light .quick-toggle-arrow, .dwn-popover.dwn-chrome-light .quick-toggle-menu-button { color:#202530; background-color:rgba(255,255,255,.36); }
+.dwn-popover.dwn-chrome-dark .quick-toggle-arrow, .dwn-popover.dwn-chrome-dark .quick-toggle-menu-button { color:#f4f7fc; background-color:rgba(255,255,255,.08); }
+.dwn-popover .quick-toggle-arrow:checked, .dwn-popover .quick-toggle-menu-button:checked { color:#ffffff; background-color:#0962cd; }
+.dwn-popover .quick-slider { border-radius:18px; padding:8px 4px; }
+.dwn-popover.dwn-chrome-light .quick-slider { color:#202530; background-color:rgba(255,255,255,.36); }
+.dwn-popover.dwn-chrome-dark .quick-slider { color:#f4f7fc; background-color:rgba(255,255,255,.06); }
+.dwn-popover .slider { -barlevel-active-background-color:#0a84ff; -barlevel-active-border-color:#0a84ff; -slider-handle-radius:8px; }
+.dwn-popover.dwn-chrome-light .slider { color:#ffffff; -barlevel-background-color:rgba(28,45,66,.14); -barlevel-border-color:transparent; }
+.dwn-popover.dwn-chrome-dark .slider { color:#ffffff; -barlevel-background-color:rgba(255,255,255,.17); -barlevel-border-color:transparent; }
+.dwn-popover .quick-toggle-menu { border-radius:20px; border:0; }
+.dwn-popover.dwn-chrome-light .quick-toggle-menu { color:#202530; background-color:rgba(255,255,255,.46); }
+.dwn-popover.dwn-chrome-dark .quick-toggle-menu { color:#f4f7fc; background-color:rgba(255,255,255,.08); }
+.dwn-popover.dwn-chrome-light .icon-button { color:#202530; background-color:rgba(255,255,255,.40); }
+.dwn-popover.dwn-chrome-dark .icon-button { color:#f4f7fc; background-color:rgba(255,255,255,.08); }
+
+.dwn-popup-glass-content { padding:20px; }
+.dwn-popover .quick-toggle:checked .quick-toggle-subtitle { color:rgba(255,255,255,.84); }
+.dwn-popover .quick-menu-toggle:checked .quick-toggle-arrow, .dwn-popover .quick-toggle-has-menu:checked .quick-toggle-menu-button { color:#ffffff; background-color:#0962cd; }
+.dwn-popover.dwn-chrome-light .calendar, .dwn-popover.dwn-chrome-light .datemenu-today-button, .dwn-popover.dwn-chrome-light .world-clocks-button, .dwn-popover.dwn-chrome-light .weather-button, .dwn-popover.dwn-chrome-light .events-button { color:#202530; background-color:rgba(255,255,255,.32); border:0; border-radius:18px; }
+.dwn-popover.dwn-chrome-dark .calendar, .dwn-popover.dwn-chrome-dark .datemenu-today-button, .dwn-popover.dwn-chrome-dark .world-clocks-button, .dwn-popover.dwn-chrome-dark .weather-button, .dwn-popover.dwn-chrome-dark .events-button { color:#f4f7fc; background-color:rgba(255,255,255,.06); border:0; border-radius:18px; }
+.dwn-popover.dwn-chrome-light .calendar-day-base, .dwn-popover.dwn-chrome-light .calendar-month-label, .dwn-popover.dwn-chrome-light .calendar-day-heading { color:#202530; }
+.dwn-popover.dwn-chrome-dark .calendar-day-base, .dwn-popover.dwn-chrome-dark .calendar-month-label, .dwn-popover.dwn-chrome-dark .calendar-day-heading { color:#f4f7fc; }
+.dwn-popover .calendar-day.calendar-today { color:#ffffff; background-color:#0962cd; }
+
+/* Symbolic native dock icons follow this optional material's independent mode. */
+.dwn-native-glass-light StIcon { color:#202530; }
+.dwn-native-glass-dark StIcon { color:#ffffff; }
+
+/* Selected 01B: integrated controls and one material for native panel popups. */
+#panel.dwn-panel-light { color:#22323a; text-shadow:0 1px 2px rgba(255,255,255,.28); }
+#panel.dwn-panel-dark { color:#f0f4f6; text-shadow:0 1px 2px rgba(0,0,0,.35); }
+#panel.dwn-panel .clock-display .clock { border:0; background-color:transparent; box-shadow:none; border-radius:99px; padding:0 12px; }
+#panel.dwn-panel .clock-display:hover .clock, #panel.dwn-panel .clock-display:active .clock { background-color:rgba(128,150,162,.10); }
+.dwn-popover.dwn-chrome-light .popup-menu-content { background-color:rgba(255,255,255,.045); color:#22323a; }
+.dwn-popover.dwn-chrome-dark .popup-menu-content { background-color:rgba(255,255,255,.02); color:#f0f4f6; }
+.dwn-popover .quick-menu-toggle, .dwn-popover .quick-toggle-has-menu { border-radius:20px; padding:0; border:0; box-shadow:none; }
+.dwn-popover.dwn-chrome-light .quick-menu-toggle, .dwn-popover.dwn-chrome-light .quick-toggle-has-menu { background-color:rgba(255,255,255,.46); color:#22323a; }
+.dwn-popover.dwn-chrome-dark .quick-menu-toggle, .dwn-popover.dwn-chrome-dark .quick-toggle-has-menu { background-color:rgba(255,255,255,.065); color:#f0f4f6; }
+.dwn-popover .quick-menu-toggle:checked, .dwn-popover .quick-toggle-has-menu:checked { background-color:#0962cd; color:#ffffff; }
+.dwn-popover .quick-menu-toggle > StBoxLayout, .dwn-popover .quick-toggle-has-menu > StBoxLayout { spacing:0; }
+.dwn-popover .quick-menu-toggle .quick-toggle, .dwn-popover .quick-menu-toggle .quick-toggle-arrow, .dwn-popover .quick-toggle-has-menu .quick-toggle, .dwn-popover .quick-toggle-has-menu .quick-toggle-menu-button { background-color:transparent !important; box-shadow:none; border:0; margin:0; }
+.dwn-popover .quick-menu-toggle .quick-toggle:ltr, .dwn-popover .quick-toggle-has-menu .quick-toggle:ltr { border-radius:20px 0 0 20px; }
+.dwn-popover .quick-menu-toggle .quick-toggle:rtl, .dwn-popover .quick-toggle-has-menu .quick-toggle:rtl { border-radius:0 20px 20px 0; }
+.dwn-popover .quick-menu-toggle .quick-toggle-arrow:ltr, .dwn-popover .quick-toggle-has-menu .quick-toggle-menu-button:ltr { border-radius:0 20px 20px 0; border-left:1px solid rgba(128,150,162,.14); }
+.dwn-popover .quick-menu-toggle .quick-toggle-arrow:rtl, .dwn-popover .quick-toggle-has-menu .quick-toggle-menu-button:rtl { border-radius:20px 0 0 20px; border-right:1px solid rgba(128,150,162,.14); }
+.dwn-popover .quick-menu-toggle .quick-toggle-arrow, .dwn-popover .quick-toggle-has-menu .quick-toggle-menu-button { padding:8px 10px; }
+.dwn-popover .quick-menu-toggle:checked .quick-toggle, .dwn-popover .quick-menu-toggle:checked .quick-toggle-arrow, .dwn-popover .quick-toggle-has-menu:checked .quick-toggle, .dwn-popover .quick-toggle-has-menu:checked .quick-toggle-menu-button { color:#ffffff; }
+.dwn-popover .quick-menu-toggle .quick-toggle:hover, .dwn-popover .quick-menu-toggle .quick-toggle-arrow:hover, .dwn-popover .quick-toggle-has-menu .quick-toggle:hover, .dwn-popover .quick-toggle-has-menu .quick-toggle-menu-button:hover { background-color:rgba(128,150,162,.08) !important; }
+.dwn-popover .quick-menu-toggle .quick-toggle:focus, .dwn-popover .quick-menu-toggle .quick-toggle-arrow:focus, .dwn-popover .quick-toggle-has-menu .quick-toggle:focus, .dwn-popover .quick-toggle-has-menu .quick-toggle-menu-button:focus { box-shadow:inset 0 0 0 2px rgba(19,134,251,.65); }
+.dwn-popover .quick-slider .icon-button { background-color:transparent; box-shadow:none; }
+.dwn-popover .quick-toggle-arrow, .dwn-popover .quick-toggle-menu-button { min-width:12px; }
+.dwn-popover .message-list, .dwn-popover .message-list-placeholder { background-color:transparent; }
+.dwn-popover.dwn-chrome-light .message-list, .dwn-popover.dwn-chrome-light .message-list-placeholder, .dwn-popover.dwn-chrome-light .datemenu-today-button .day-label, .dwn-popover.dwn-chrome-light .datemenu-today-button .date-label { color:#22323a; }
+.dwn-popover.dwn-chrome-dark .message-list, .dwn-popover.dwn-chrome-dark .message-list-placeholder, .dwn-popover.dwn-chrome-dark .datemenu-today-button .day-label, .dwn-popover.dwn-chrome-dark .datemenu-today-button .date-label { color:#f0f4f6; }
+.dwn-popover .message { border:0; border-radius:18px; box-shadow:none; }
+/* Shell 46 compensates the two native borders with -2px end padding.
+ * Removing the borders alone wraps the section width to 2^32 in St.
+ * Scope the reset to the old sections, including right-to-left locales. */
+.dwn-popover .message-list-section .message { padding:0; }
+.dwn-popover.dwn-chrome-light .message { color:#22323a; background-color:rgba(255,255,255,.46); }
+.dwn-popover.dwn-chrome-dark .message { color:#f0f4f6; background-color:rgba(255,255,255,.065); }
+.dwn-popover.dwn-chrome-light .message .message-body, .dwn-popover.dwn-chrome-light .message .message-title, .dwn-popover.dwn-chrome-light .message .message-source-title { color:#22323a; }
+.dwn-popover.dwn-chrome-dark .message .message-body, .dwn-popover.dwn-chrome-dark .message .message-title, .dwn-popover.dwn-chrome-dark .message .message-source-title { color:#f0f4f6; }
+.dwn-native-card { border:0; border-radius:26px; background-color:transparent !important; box-shadow:0 10px 32px rgba(0,0,0,.16); }
+.dwn-native-card.dwn-chrome-light { color:#22323a; text-shadow:none; }
+.dwn-native-card.dwn-chrome-dark { color:#f0f4f6; text-shadow:none; }
+.dwn-native-card.dwn-chrome-light .message-body, .dwn-native-card.dwn-chrome-light .message-title, .dwn-native-card.dwn-chrome-light .message-source-title { color:#22323a; }
+.dwn-native-card.dwn-chrome-dark .message-body, .dwn-native-card.dwn-chrome-dark .message-title, .dwn-native-card.dwn-chrome-dark .message-source-title { color:#f0f4f6; }
+.dwn-native-card.dwn-chrome-light .message-header { color:rgba(34,50,58,.74); }
+.dwn-native-card.dwn-chrome-dark .message-header { color:rgba(240,244,246,.74); }
+.dwn-native-card .message-close-button, .dwn-native-card .message-expand-button { border-radius:99px; }
+.dwn-native-card.dwn-chrome-light .message-close-button, .dwn-native-card.dwn-chrome-light .message-expand-button { color:#22323a; background-color:rgba(255,255,255,.46); }
+.dwn-native-card.dwn-chrome-dark .message-close-button, .dwn-native-card.dwn-chrome-dark .message-expand-button { color:#f0f4f6; background-color:rgba(255,255,255,.08); }
+.dwn-popover .calendar-day-base, .dwn-popover .calendar-month-label, .dwn-popover .calendar .pager-button { background-color:transparent; border:0; box-shadow:none; }
+.dwn-popover .calendar-day-base:hover, .dwn-popover .calendar .pager-button:hover { background-color:rgba(128,150,162,.12); }
+.dwn-popover.dwn-chrome-light .calendar .pager-button { color:#22323a; }
+.dwn-popover.dwn-chrome-dark .calendar .pager-button { color:#f0f4f6; }
+.dwn-popover .calendar-day.calendar-today, .dwn-popover .calendar-day.calendar-today:hover { color:#ffffff; background-color:#0962cd; }
+.dwn-popover.dwn-chrome-light .events-button StLabel, .dwn-popover.dwn-chrome-light .world-clocks-button StLabel, .dwn-popover.dwn-chrome-light .weather-button StLabel { color:#22323a; }
+.dwn-popover.dwn-chrome-dark .events-button StLabel, .dwn-popover.dwn-chrome-dark .world-clocks-button StLabel, .dwn-popover.dwn-chrome-dark .weather-button StLabel { color:#f0f4f6; }
+.notification-banner.dwn-native-card { width:34em; min-width:24em; max-width:34em; padding:14px; }
+.dwn-popover .calendar .calendar-day-base { background-color:transparent !important; }
+.dwn-popover .calendar .calendar-day.calendar-today, .dwn-popover .calendar .calendar-day.calendar-today:hover { color:#ffffff; background-color:#0962cd !important; }
+/* GNOME 46 names days calendar-day; newer Shells also use day-base. */
+.dwn-popover .calendar .calendar-day, .dwn-popover .calendar .calendar-day-heading { background-color:transparent !important; box-shadow:none; border:0; }
+.dwn-popover.dwn-chrome-light .calendar-day, .dwn-popover.dwn-chrome-light .calendar-day-heading { color:#22323a; }
+.dwn-popover.dwn-chrome-dark .calendar-day, .dwn-popover.dwn-chrome-dark .calendar-day-heading { color:#f0f4f6; }
+.dwn-popover .calendar .calendar-day:hover { background-color:rgba(128,150,162,.12) !important; }
+.dwn-popover .calendar .calendar-day.calendar-today, .dwn-popover .calendar .calendar-day.calendar-today:hover { color:#ffffff; background-color:#0962cd !important; }
+
+/* Light glass keeps dark, opaque glyphs instead of inheriting white Shell text. */
+#panel.dwn-panel.dwn-panel-light StLabel, #panel.dwn-panel.dwn-panel-light StIcon { color:#0b1620; text-shadow:none; }
+#panel.dwn-panel.dwn-panel-dark StLabel, #panel.dwn-panel.dwn-panel-dark StIcon { color:#f6f9ff; text-shadow:none; }
+
+/* Native shell dialogs and transient volume/brightness cards share the theme.
+ * Scoped classes are removed when the corresponding theme is disabled. */
+.modal-dialog.dwn-native-card { border-radius:26px; border:0; background-color:transparent; }
+.dwn-native-card.dwn-chrome-light StLabel, .dwn-native-card.dwn-chrome-light StIcon { color:#22323a; text-shadow:none; }
+.dwn-native-card.dwn-chrome-dark StLabel, .dwn-native-card.dwn-chrome-dark StIcon { color:#f0f4f6; text-shadow:none; }
+.dwn-native-card .modal-dialog-button,
+.dwn-native-card .modal-dialog-linked-button { border-radius:14px; border:0; box-shadow:none; }
+.dwn-native-card.dwn-chrome-light .modal-dialog-button,
+.dwn-native-card.dwn-chrome-light .modal-dialog-linked-button { background-color:rgba(255,255,255,.46); color:#22323a; }
+.dwn-native-card.dwn-chrome-dark .modal-dialog-button,
+.dwn-native-card.dwn-chrome-dark .modal-dialog-linked-button { background-color:rgba(255,255,255,.08); color:#f0f4f6; }
+.dwn-native-card .modal-dialog-button:hover,
+.dwn-native-card .modal-dialog-linked-button:hover,
+.dwn-native-card .modal-dialog-button:focus,
+.dwn-native-card .modal-dialog-linked-button:focus { background-color:rgba(128,150,162,.20); }
+.dwn-native-card .modal-dialog-button:default,
+.dwn-native-card .modal-dialog-linked-button:default { background-color:#0962cd; color:white; }
+.dwn-native-card .modal-dialog-button:default StLabel,
+.dwn-native-card .modal-dialog-linked-button:default StLabel { color:white; }
+.dwn-native-card StEntry { border-radius:12px; border:1px solid rgba(128,150,162,.28); box-shadow:none; }
+.dwn-native-card.dwn-chrome-light StEntry { color:#22323a; background-color:rgba(255,255,255,.46); }
+.dwn-native-card.dwn-chrome-dark StEntry { color:#f0f4f6; background-color:rgba(255,255,255,.08); }
+.dwn-native-card StEntry:focus { border-color:#1386fb; }
+.osd-window.dwn-native-card { border-radius:26px; }
+.osd-window.dwn-native-card .level { -barlevel-active-background-color:#1386fb; -barlevel-active-border-color:#1386fb; -barlevel-border-width:0; }
+.osd-window.dwn-native-card.dwn-chrome-light .level { -barlevel-background-color:rgba(28,45,66,.16); }
+.osd-window.dwn-native-card.dwn-chrome-dark .level { -barlevel-background-color:rgba(255,255,255,.18); }
+
+.dwn-native-card .notification-button { border:0; border-radius:14px; box-shadow:none; }
+.dwn-native-card.dwn-chrome-light .notification-button { color:#22323a; background-color:rgba(255,255,255,.46); }
+.dwn-native-card.dwn-chrome-dark .notification-button { color:#f0f4f6; background-color:rgba(255,255,255,.08); }
+.dwn-native-card .notification-button:hover, .dwn-native-card .notification-button:focus { background-color:rgba(128,150,162,.20); }
+/* GNOME 48+ adds a separate divider; the menu-button border supplies it. */
+.dwn-popover .quick-toggle-has-menu .quick-toggle-separator { width:0; min-width:0; margin:0; padding:0; border:0; background-color:transparent; }
+
+/* Liquid glass. Highlight interior controls without extending the paint bounds
+   of the transparent dock and popup backings. */
+#panel.dwn-panel.dwn-liquid .panel-button:hover,
+#panel.dwn-panel.dwn-liquid .panel-button:focus,
+.dwn-liquid.dwn-native-glass-dark .app-well-app:hover .overview-icon,
+.dwn-liquid.dwn-native-glass-light .app-well-app:hover .overview-icon,
+.dwn-liquid.dwn-native-glass-dark .app-well-app:focus .overview-icon,
+.dwn-liquid.dwn-native-glass-light .app-well-app:focus .overview-icon {
+    border-radius: 99px;
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(237,246,255,.32);
+    background-gradient-end: rgba(124,160,255,.16);
+    box-shadow: none;
+}
+
+.dwn-popover.dwn-liquid .popup-menu-content { box-shadow: none; }
+.dwn-popover.dwn-liquid .popup-menu-item { border-radius: 18px; }
+.dwn-popover.dwn-liquid .popup-menu-item:hover,
+.dwn-popover.dwn-liquid .popup-menu-item:focus {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(181,206,255,.23);
+    background-gradient-end: rgba(121,152,238,.18);
+    box-shadow: none;
+}
+.dwn-popover.dwn-liquid .quick-toggle,
+.dwn-popover.dwn-liquid .quick-menu-toggle,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu,
+.dwn-popover.dwn-liquid .quick-slider,
+.dwn-popover.dwn-liquid .quick-toggle-menu,
+.dwn-popover.dwn-liquid .message,
+.dwn-popover.dwn-liquid .calendar,
+.dwn-popover.dwn-liquid .datemenu-today-button,
+.dwn-popover.dwn-liquid .events-button,
+.dwn-popover.dwn-liquid .world-clocks-button,
+.dwn-popover.dwn-liquid .weather-button,
+.dwn-popover.dwn-liquid .icon-button,
+.dwn-native-card.dwn-liquid .modal-dialog-button,
+.dwn-native-card.dwn-liquid .modal-dialog-linked-button,
+.dwn-native-card.dwn-liquid .notification-button,
+.dwn-native-card.dwn-liquid StEntry {
+    box-shadow: none;
+}
+/* One refracting pane per popover. A shallow tonal ramp gives the controls
+ * separation without a row of bright bevels, or an extra offscreen surface.
+ * St composites the gradient over the inherited background fill. */
+.dwn-popover.dwn-liquid .quick-toggle,
+.dwn-popover.dwn-liquid .quick-menu-toggle,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu,
+.dwn-popover.dwn-liquid .quick-slider,
+.dwn-popover.dwn-liquid .calendar,
+.dwn-popover.dwn-liquid .datemenu-today-button,
+.dwn-popover.dwn-liquid .events-button,
+.dwn-popover.dwn-liquid .world-clocks-button,
+.dwn-popover.dwn-liquid .weather-button {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(249,252,255,.105);
+    background-gradient-end: rgba(196,218,244,.057);
+}
+.dwn-popover.dwn-liquid.dwn-chrome-light .quick-toggle,
+.dwn-popover.dwn-liquid.dwn-chrome-light .quick-menu-toggle,
+.dwn-popover.dwn-liquid.dwn-chrome-light .quick-toggle-has-menu,
+.dwn-popover.dwn-liquid.dwn-chrome-light .quick-slider,
+.dwn-popover.dwn-liquid.dwn-chrome-light .calendar,
+.dwn-popover.dwn-liquid.dwn-chrome-light .datemenu-today-button,
+.dwn-popover.dwn-liquid.dwn-chrome-light .events-button,
+.dwn-popover.dwn-liquid.dwn-chrome-light .world-clocks-button,
+.dwn-popover.dwn-liquid.dwn-chrome-light .weather-button {
+    background-gradient-start: rgba(255,255,255,.46);
+    background-gradient-end: rgba(248,252,255,.26);
+}
+.dwn-popover.dwn-liquid .quick-menu-toggle .quick-toggle,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu .quick-toggle {
+    background-gradient-direction: none;
+}
+.dwn-popover.dwn-liquid .quick-toggle-menu {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(215,236,255,.085);
+    background-gradient-end: rgba(147,200,255,.038);
+}
+.dwn-popover.dwn-liquid.dwn-chrome-dark .quick-toggle-menu {
+    background-color: rgba(19,32,49,.63);
+}
+.dwn-popover.dwn-liquid.dwn-chrome-light .quick-toggle-menu {
+    background-color: rgba(250,253,255,.78);
+}
+.dwn-popover.dwn-liquid .quick-toggle-menu .header .icon.active {
+    color:#05182b; background-color:#449cea;
+}
+.dwn-popover.dwn-liquid .quick-toggle:focus,
+.dwn-popover.dwn-liquid .icon-button:focus,
+.dwn-popover.dwn-liquid .slider-bin:focus,
+.dwn-popover.dwn-liquid .message:focus,
+.dwn-popover.dwn-liquid .datemenu-today-button:focus,
+.dwn-popover.dwn-liquid .events-button:focus,
+.dwn-popover.dwn-liquid .world-clocks-button:focus,
+.dwn-popover.dwn-liquid .weather-button:focus,
+.dwn-popover.dwn-liquid .popup-menu-item:focus,
+.dwn-native-card.dwn-liquid .notification-button:focus,
+.dwn-native-card.dwn-liquid StEntry:focus {
+    box-shadow: inset 0 0 0 2px #449cea;
+}
+.dwn-popover.dwn-liquid .quick-menu-toggle .quick-toggle,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu .quick-toggle { box-shadow: none; }
+.dwn-popover.dwn-liquid .quick-menu-toggle .quick-toggle:focus,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu .quick-toggle:focus {
+    background-color: rgba(68,156,234,.14);
+    box-shadow: inset 0 0 0 2px #449cea;
+}
+/* The flat colour at the centre matches the source slider. Dark ink has
+ * sufficient contrast on this brighter blue in both screen modes. */
+.dwn-popover.dwn-liquid .quick-toggle:checked,
+.dwn-popover.dwn-liquid .quick-menu-toggle:checked,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu:checked,
+.dwn-popover.dwn-liquid .quick-menu-toggle:checked .quick-toggle-arrow,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu:checked .quick-toggle-menu-button,
+.dwn-popover.dwn-liquid .quick-toggle-arrow:checked,
+.dwn-popover.dwn-liquid .quick-toggle-menu-button:checked,
+.dwn-native-card.dwn-liquid .modal-dialog-button:default,
+.dwn-native-card.dwn-liquid .modal-dialog-linked-button:default {
+    color: #05182b;
+    background-color: #449cea;
+    background-gradient-direction: none;
+}
+.dwn-popover.dwn-liquid .quick-toggle:checked:hover,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu:checked:hover,
+.dwn-popover.dwn-liquid .quick-menu-toggle:checked:hover {
+    background-gradient-direction: vertical;
+    background-gradient-start: #63aff2;
+    background-gradient-end: #449cea;
+}
+.dwn-popover.dwn-liquid .quick-menu-toggle:checked .quick-toggle,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu:checked .quick-toggle {
+    color:#05182b; background-color: transparent; background-gradient-direction: none;
+}
+.dwn-popover.dwn-liquid .quick-toggle:checked:focus,
+.dwn-popover.dwn-liquid .quick-menu-toggle:checked .quick-toggle:focus,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu:checked .quick-toggle:focus,
+.dwn-native-card.dwn-liquid .modal-dialog-linked-button:default:focus,
+.dwn-native-card.dwn-liquid .modal-dialog-button:default:focus {
+    box-shadow: inset 0 0 0 2px #05182b;
+}
+.dwn-popover.dwn-liquid .quick-menu-toggle:checked .quick-toggle:focus,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu:checked .quick-toggle:focus {
+    background-color: rgba(255,255,255,.12);
+}
+.dwn-popover.dwn-liquid .slider {
+    -barlevel-active-background-color: #449cea;
+    -barlevel-active-border-color: #449cea;
+    -slider-handle-radius: 11px;
+    -barlevel-height: 7px;
+}
+/* The Shell gives the date an actual :selected pseudo-class, even if
+ * keyboard focus moves to the events list. Today stays solid. A second
+ * day gets an outline that does not change row metrics. St skips inset
+ * shadows when there is no fill, even when the CSS shadow is present. */
+.dwn-popover .calendar .calendar-day:selected,
+.dwn-popover .calendar .calendar-day-base:selected,
+.dwn-popover .calendar .calendar-day:focus {
+    background-color: rgba(50,117,221,.16) !important;
+    box-shadow: inset 0 0 0 2px #3275dd;
+}
+.dwn-popover .calendar .calendar-day.calendar-today:selected { box-shadow: none; }
+.dwn-popover .calendar .calendar-day.calendar-today:focus { box-shadow: inset 0 0 0 2px white; }
+.dwn-popover.dwn-liquid .calendar .calendar-day:selected,
+.dwn-popover.dwn-liquid .calendar .calendar-day-base:selected,
+.dwn-popover.dwn-liquid .calendar .calendar-day:focus,
+.dwn-popover.dwn-liquid .calendar .calendar-day-base:focus {
+    background-color: rgba(68,156,234,.16) !important;
+    box-shadow: inset 0 0 0 2px #449cea;
+}
+.dwn-popover.dwn-liquid .calendar .calendar-day.calendar-today,
+.dwn-popover.dwn-liquid .calendar .calendar-day.calendar-today:hover,
+.dwn-popover.dwn-liquid .calendar .calendar-day.calendar-today:selected {
+    background-color:#449cea !important; color:#05182b; box-shadow:none;
+}
+.dwn-popover.dwn-liquid .calendar .calendar-day.calendar-today:focus { box-shadow:inset 0 0 0 2px #05182b; }
+.dwn-native-card.dwn-liquid { box-shadow: none; }
+.osd-window.dwn-native-card.dwn-liquid .level {
+    min-height: 16px;
+    -barlevel-height:8px;
+    -barlevel-active-background-color:#449cea;
+    -barlevel-active-border-color:#449cea;
+}
+
+#panel.dwn-panel.dwn-liquid .panel-button:active,
+.dwn-popover.dwn-liquid .popup-menu-item:active,
+.dwn-popover.dwn-liquid .quick-toggle:active {
+    background-color: rgba(68,156,234,.34);
+    box-shadow: inset 0 1px 3px rgba(36,70,140,.35);
+}
+.dwn-native-card.dwn-liquid .modal-dialog-button,
+.dwn-native-card.dwn-liquid .modal-dialog-linked-button,
+.dwn-native-card.dwn-liquid .notification-button { border-radius: 99px; }
+.dwn-popover.dwn-liquid .slider.dwn-lens-handle { color:transparent; }
+.dwn-popover.dwn-liquid.dwn-chrome-dark .quick-toggle-subtitle { color:#f2f6fc; }
+.dwn-popover.dwn-liquid.dwn-chrome-light .quick-toggle-subtitle { color:#253745; }
+.dwn-popover.dwn-liquid .quick-toggle:checked .quick-toggle-subtitle,
+.dwn-popover.dwn-liquid .quick-menu-toggle:checked .quick-toggle-subtitle,
+.dwn-popover.dwn-liquid .quick-toggle-has-menu:checked .quick-toggle-subtitle { color:#05182b; }
+.dwn-native-card.dwn-liquid StEntry:focus { border-color: #449cea; }
+.dwn-popover.dwn-liquid .toggle-switch:checked {
+    background-color:#57bb5b;
+    background-gradient-direction:none;
+    color:#0a361c;
+}
+.dwn-popover.dwn-liquid .toggle-switch .handle,
+.dwn-popover.dwn-liquid .toggle-switch:checked .handle {
+    background-color:rgba(242,252,255,.42);
+    background-gradient-direction:vertical;
+    background-gradient-start:rgba(255,255,255,.70);
+    background-gradient-end:rgba(229,247,255,.29);
+    border:1px solid rgba(255,255,255,.67);
+    border-bottom-color:rgba(214,245,255,.45);
+    box-shadow:0 1px 4px rgba(3,37,68,.27);
+}
+.dwn-popover.dwn-liquid .toggle-switch:checked .handle {
+    background-color:rgba(252,255,255,.18);
+    background-gradient-start:rgba(255,255,255,.59);
+    background-gradient-end:rgba(223,255,236,.24);
+}
+
+/* The desktop and Shell can have opposite colour schemes. Shell sets a
+ * literal colour on the timestamp and header controls, so setting only
+ * .message would leave the app icon, time and group controls behind.
+ * Keep the date menu independent from event times in the calendar. */
+.dwn-popover.dwn-chrome-light .message .message-header,
+.dwn-popover.dwn-chrome-light .message .message-header .event-time,
+.dwn-native-card.dwn-chrome-light .message-header .event-time { color: #344456; }
+.dwn-popover.dwn-chrome-dark .message .message-header,
+.dwn-popover.dwn-chrome-dark .message .message-header .event-time,
+.dwn-native-card.dwn-chrome-dark .message-header .event-time { color: #e0eaf6; }
+
+.dwn-popover.dwn-chrome-light .message .message-close-button,
+.dwn-popover.dwn-chrome-light .message .message-expand-button,
+.dwn-popover.dwn-chrome-light .message-notification-group .message-collapse-button,
+.dwn-popover.dwn-chrome-light .message-list-clear-button {
+    color: #152b41;
+    background-color: rgba(22,46,74,.08);
+}
+.dwn-popover.dwn-chrome-dark .message .message-close-button,
+.dwn-popover.dwn-chrome-dark .message .message-expand-button,
+.dwn-popover.dwn-chrome-dark .message-notification-group .message-collapse-button,
+.dwn-popover.dwn-chrome-dark .message-list-clear-button {
+    color: #f6f9ff;
+    background-color: rgba(255,255,255,.09);
+}
+.dwn-popover.dwn-chrome-light .message .message-media-control { color: #152b41; }
+.dwn-popover.dwn-chrome-dark .message .message-media-control { color: #f6f9ff; }
+.dwn-popover .message .message-media-control:insensitive { color: rgba(125,143,164,.72); }
+.dwn-popover .message .message-header .message-close-button:hover,
+.dwn-popover .message .message-header .message-expand-button:hover,
+.dwn-popover .message-notification-group .message-group-header .message-collapse-button:hover,
+.dwn-popover .message-list .message-list-clear-button:hover,
+.dwn-popover .message .message-media-control:hover {
+    background-color: rgba(108,158,220,.24);
+}
+.dwn-popover .message .message-header .message-close-button:active,
+.dwn-popover .message .message-header .message-expand-button:active,
+.dwn-popover .message-notification-group .message-group-header .message-collapse-button:active,
+.dwn-popover .message-list .message-list-clear-button:active,
+.dwn-popover .message .message-media-control:active {
+    background-color: rgba(68,156,234,.35);
+}
+.dwn-popover .message .message-header .message-close-button:focus,
+.dwn-popover .message .message-header .message-expand-button:focus,
+.dwn-popover .message-notification-group .message-group-header .message-collapse-button:focus,
+.dwn-popover .message-list .message-list-clear-button:focus,
+.dwn-popover .message .message-media-control:focus {
+    box-shadow: inset 0 0 0 2px #449cea;
+}
+
+/* GNOME 48+ deliberately paints grouped notifications on top of each other.
+ * An opaque fill inside each card prevents covered text bleeding through.
+ * Keep the outer popup translucent and the native group's input and spacing. */
+.dwn-popover.dwn-chrome-light .message-notification-group.dwn-stacked .message {
+    background-color: #edf1f6;
+}
+.dwn-popover.dwn-chrome-dark .message-notification-group.dwn-stacked .message {
+    background-color: #303744;
+}
+.dwn-popover.dwn-chrome-light .message-notification-group.dwn-stacked .message:hover,
+.dwn-popover.dwn-chrome-light .message-notification-group.dwn-stacked .message:focus {
+    background-color: #f9fbff;
+}
+.dwn-popover.dwn-chrome-dark .message-notification-group.dwn-stacked .message:hover,
+.dwn-popover.dwn-chrome-dark .message-notification-group.dwn-stacked .message:focus {
+    background-color: #414c60;
+}
+
+/* Keep the native keyboard focus visible over either dialog material. */
+.dwn-native-card.dwn-liquid .modal-dialog-button:focus,
+.dwn-native-card.dwn-liquid .modal-dialog-linked-button:focus {
+    box-shadow: inset 0 0 0 2px #78aaff;
+}
+.dwn-native-card.dwn-liquid .modal-dialog-button:active,
+.dwn-native-card.dwn-liquid .modal-dialog-linked-button:active {
+    box-shadow: inset 0 2px 3px rgba(18,38,75,.32);
+}

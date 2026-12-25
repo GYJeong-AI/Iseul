@@ -1,0 +1,197 @@
+﻿위치,설명,GSettings 키,형식,새 기본값,v41 스키마,v41 기본값,이전 정책,검증 범주,관찰 범위·시험
+내 데스크톱,위치 잠금,layout-locked,b,false,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+내 데스크톱,배치,positions,s,'{}',org.gnome.shell.extensions.desktop-widgets,'{}',값과 형식 유지,조작,"이동·취소·원위치·잠금 / inputs, relocate, tour, display"
+내 데스크톱,위젯 배율,widget-scale,d,1.0,org.gnome.shell.extensions.desktop-widgets,1.0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+내 데스크톱,길게 누르는 시간,drag-hold-ms,i,400,org.gnome.shell.extensions.desktop-widgets,400,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,데스크톱 테마 사용,theme-enabled,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,재질,theme-style,s,'liquid',org.gnome.shell.extensions.desktop-widgets,'classic',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,데스크톱 밝기,theme-color-mode,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,동작 효과,motion-enabled,b,true,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,창 대신 배경화면만 굴절,safe-backdrop,b,false,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,렌더링 품질,glass-quality,s,'balanced',org.gnome.shell.extensions.desktop-widgets,'balanced',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,모서리 반경,common-glass-radius,i,18,org.gnome.shell.extensions.desktop-widgets,18,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,흐림,common-glass-blur,i,24,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,색 농도,common-glass-tint,d,0.15,org.gnome.shell.extensions.desktop-widgets,0.15,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,굴절,common-glass-refraction,i,65,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,투명도,common-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,제목 글꼴,common-title-font,s,'system',신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,제목 크기,common-title-size,i,26,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,본문 글꼴,common-body-font,s,'system',신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,본문 크기,common-body-size,i,14,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+공통 외관,글자색,common-text-color,s,'auto',신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+배경화면,배경 유형,wallpaper-mode,s,'off',org.gnome.shell.extensions.desktop-widgets,'off',값과 형식 유지,조작,"사진·영상·시스템 배경 / media, ui"
+배경화면,파일 선택,wallpaper-uri,s,'',org.gnome.shell.extensions.desktop-widgets,'',값과 형식 유지,조작,"선택·실패·이전 값 유지 / ui, io, media"
+배경화면,대체 이미지,wallpaper-fallback-uri,s,'',org.gnome.shell.extensions.desktop-widgets,'',값과 형식 유지,조작,잘못된 대체 파일 저장 거부 / ui
+배경화면,화면 맞춤,wallpaper-scaling,s,'cover',org.gnome.shell.extensions.desktop-widgets,'cover',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+배경화면,표시 영역,wallpaper-framing,s,'{}',org.gnome.shell.extensions.desktop-widgets,'{}',값과 형식 유지,조작,"표시 영역 설정·저장 전 확인 / ui, media"
+배경화면,음소거,wallpaper-muted,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+배경화면,반복 재생,wallpaper-loop,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+배경화면,배터리 사용 시 정지,wallpaper-pause-battery,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+배경화면,전체 화면에서 정지,wallpaper-pause-fullscreen,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+배경화면,프레임 속도,wallpaper-fps,i,15,org.gnome.shell.extensions.desktop-widgets,15,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+배경화면,디코딩 너비,wallpaper-max-width,i,960,org.gnome.shell.extensions.desktop-widgets,960,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,데스크톱에 표시,calendar-visible,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+달력,한 주의 시작,calendar-week-start,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,오늘 강조,calendar-highlight-today,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,너비,calendar-width,i,320,org.gnome.shell.extensions.desktop-widgets,320,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,밝기,calendar-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,제목 글꼴,calendar-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,제목 크기,calendar-title-size,i,32,org.gnome.shell.extensions.desktop-widgets,32,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,본문 글꼴,calendar-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,본문 크기,calendar-body-size,i,14,org.gnome.shell.extensions.desktop-widgets,14,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,글자색,calendar-text-color,s,'auto',org.gnome.shell.extensions.desktop-widgets,'auto',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,모서리 반경,calendar-glass-radius,i,28,org.gnome.shell.extensions.desktop-widgets,28,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,흐림,calendar-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,색 농도,calendar-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,굴절,calendar-glass-refraction,i,65,org.gnome.shell.extensions.desktop-widgets,65,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+달력,투명도,calendar-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,데스크톱에 표시,todo-visible,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+할 일,완료 효과 시간,todo-animation-ms,i,180,org.gnome.shell.extensions.desktop-widgets,180,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,너비,todo-width,i,320,org.gnome.shell.extensions.desktop-widgets,320,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,밝기,todo-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,제목 글꼴,todo-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,제목 크기,todo-title-size,i,32,org.gnome.shell.extensions.desktop-widgets,32,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,본문 글꼴,todo-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,본문 크기,todo-body-size,i,14,org.gnome.shell.extensions.desktop-widgets,14,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,글자색,todo-text-color,s,'auto',org.gnome.shell.extensions.desktop-widgets,'auto',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,모서리 반경,todo-glass-radius,i,28,org.gnome.shell.extensions.desktop-widgets,28,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,흐림,todo-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,색 농도,todo-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,굴절,todo-glass-refraction,i,65,org.gnome.shell.extensions.desktop-widgets,65,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+할 일,투명도,todo-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,데스크톱에 표시,storage-visible,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+저장공간,파티션 상세 정보,storage-show-detail,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,저장공간 갱신 간격,storage-refresh-seconds,i,1,org.gnome.shell.extensions.desktop-widgets,1,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,너비,storage-width,i,245,org.gnome.shell.extensions.desktop-widgets,245,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,밝기,storage-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,제목 글꼴,storage-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,제목 크기,storage-title-size,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,본문 글꼴,storage-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,본문 크기,storage-body-size,i,13,org.gnome.shell.extensions.desktop-widgets,13,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,글자색,storage-text-color,s,'auto',org.gnome.shell.extensions.desktop-widgets,'auto',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,모서리 반경,storage-glass-radius,i,25,org.gnome.shell.extensions.desktop-widgets,25,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,흐림,storage-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,색 농도,storage-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,굴절,storage-glass-refraction,i,65,org.gnome.shell.extensions.desktop-widgets,65,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+저장공간,투명도,storage-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,데스크톱에 표시,folders-visible,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+즐겨찾기,폴더 목록,folders-locations,s,'[]',org.gnome.shell.extensions.desktop-widgets,'[]',값과 형식 유지,조작,중복 거부·순서·이름·목록 제거 / ui
+즐겨찾기,너비,folders-width,i,245,org.gnome.shell.extensions.desktop-widgets,245,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,밝기,folders-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,제목 글꼴,folders-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,제목 크기,folders-title-size,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,본문 글꼴,folders-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,본문 크기,folders-body-size,i,13,org.gnome.shell.extensions.desktop-widgets,13,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,글자색,folders-text-color,s,'auto',org.gnome.shell.extensions.desktop-widgets,'auto',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,모서리 반경,folders-glass-radius,i,25,org.gnome.shell.extensions.desktop-widgets,25,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,흐림,folders-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,색 농도,folders-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,굴절,folders-glass-refraction,i,65,org.gnome.shell.extensions.desktop-widgets,65,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+즐겨찾기,투명도,folders-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,데스크톱에 표시,network-visible,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+네트워크,네트워크 인터페이스,network-interface,s,'auto',org.gnome.shell.extensions.desktop-widgets,'auto',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,사용량 그래프,network-show-graph,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,네트워크 갱신 간격,network-refresh-seconds,i,2,org.gnome.shell.extensions.desktop-widgets,2,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,너비,network-width,i,245,org.gnome.shell.extensions.desktop-widgets,245,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,밝기,network-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,제목 글꼴,network-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,제목 크기,network-title-size,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,본문 글꼴,network-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,본문 크기,network-body-size,i,13,org.gnome.shell.extensions.desktop-widgets,13,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,글자색,network-text-color,s,'auto',org.gnome.shell.extensions.desktop-widgets,'auto',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,모서리 반경,network-glass-radius,i,25,org.gnome.shell.extensions.desktop-widgets,25,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,흐림,network-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,색 농도,network-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,굴절,network-glass-refraction,i,65,org.gnome.shell.extensions.desktop-widgets,65,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+네트워크,투명도,network-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,데스크톱에 표시,weather-visible,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+날씨,지역,weather-location,s,'{}',org.gnome.shell.extensions.desktop-widgets,'{}',값과 형식 유지,조작,"수동 좌표·응답 모의 시험 / ui, io, data"
+날씨,온도 단위,weather-temperature-unit,s,'celsius',org.gnome.shell.extensions.desktop-widgets,'celsius',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,시간별 예보,weather-show-hourly,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,강수 확률,weather-show-rain,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,날씨 갱신 간격,weather-refresh-minutes,i,30,org.gnome.shell.extensions.desktop-widgets,30,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,너비,weather-width,i,245,org.gnome.shell.extensions.desktop-widgets,245,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,밝기,weather-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,제목 글꼴,weather-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,제목 크기,weather-title-size,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,본문 글꼴,weather-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,본문 크기,weather-body-size,i,13,org.gnome.shell.extensions.desktop-widgets,13,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,글자색,weather-text-color,s,'auto',org.gnome.shell.extensions.desktop-widgets,'auto',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,모서리 반경,weather-glass-radius,i,25,org.gnome.shell.extensions.desktop-widgets,25,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,흐림,weather-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,색 농도,weather-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,굴절,weather-glass-refraction,i,65,org.gnome.shell.extensions.desktop-widgets,65,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+날씨,투명도,weather-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,데스크톱에 표시,music-visible,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+음악,너비,music-width,i,460,org.gnome.shell.extensions.desktop-widgets,460,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,밝기,music-mode,s,'inherit',신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,제목 글꼴,music-title-font,s,'Sans',org.gnome.shell.extensions.desktop-widgets,'Sans',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,제목 크기,music-title-size,i,32,org.gnome.shell.extensions.desktop-widgets,32,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,본문 글꼴,music-body-font,s,'Sans',org.gnome.shell.extensions.desktop-widgets,'Sans',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,본문 크기,music-body-size,i,14,org.gnome.shell.extensions.desktop-widgets,14,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,글자색,music-text-color,s,'auto',org.gnome.shell.extensions.desktop-widgets,'#ffffff',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,모서리 반경,music-glass-radius,i,28,org.gnome.shell.extensions.desktop-widgets,28,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,흐림,music-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,색 농도,music-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,굴절,music-glass-refraction,i,65,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+음악,투명도,music-transparency,i,0,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,데스크톱에 표시,topbar-visible,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+상단바,상단바 높이,topbar-height,i,28,org.gnome.shell.extensions.desktop-widgets,28,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,CPU,topbar-show-cpu,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,RAM,topbar-show-ram,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,GPU,topbar-show-gpu,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,VRAM,topbar-show-vram,b,true,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,GPT 주간 잔여량,topbar-show-codex,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,CPU·RAM 갱신 간격,panel-refresh-seconds,i,2,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,메뉴 투명도,topbar-menu-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,알림 투명도,topbar-notification-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,시스템 대화상자 투명도,topbar-dialog-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,본문 글꼴,topbar-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,본문 크기,topbar-body-size,i,13,org.gnome.shell.extensions.desktop-widgets,13,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,밝기,topbar-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,모서리 반경,topbar-glass-radius,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,흐림,topbar-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,색 농도,topbar-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,굴절,topbar-glass-refraction,i,65,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+상단바,투명도,topbar-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+독,데스크톱에 표시,dock-visible,b,false,org.gnome.shell.extensions.desktop-widgets,false,값과 형식 유지,조작,표시 스위치 양방향 동기화 / ui
+독,메뉴·도움말 투명도,dock-menu-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+독,밝기,dock-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+독,모서리 반경,dock-glass-radius,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+독,흐림,dock-glass-blur,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+독,색 농도,dock-glass-tint,d,0.16,org.gnome.shell.extensions.desktop-widgets,0.16,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+독,굴절,dock-glass-refraction,i,65,신규,,신규 기본값,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+독,투명도,dock-transparency,i,0,org.gnome.shell.extensions.desktop-widgets,0,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+터미널,터미널 프로필 연동,terminal-integration,b,false,신규,,"연동 끔, 별도 동의",조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+터미널,다크 터미널 테마,terminal-theme-enabled,b,false,org.gnome.shell.extensions.desktop-widgets,true,값과 형식 유지,조작,"동의·연동 동기화 / ui, terminal"
+터미널,터미널 재질,terminal-style,s,'classic',org.gnome.shell.extensions.desktop-widgets,'classic',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+터미널,본문 배경 투명도,terminal-transparency,i,18,org.gnome.shell.extensions.desktop-widgets,18,기존 다크 설정 이전 여부와 당시 밝기에 따라 선택,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+터미널,제목 표시줄 투명도,terminal-header-transparency,i,25,org.gnome.shell.extensions.desktop-widgets,25,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+앱 설정,앱 밝기,app-color-mode,s,'inherit',org.gnome.shell.extensions.desktop-widgets,'inherit',값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+앱 설정,앱 효과 줄이기,reduce-effects,b,false,io.github.desktopwidgets.Manager,false,값과 형식 유지,조작,GTK 컨트롤 조작·편집 값 변화 확인 / ui
+앱 설정,언어,ui-language,s,'system',io.github.desktopwidgets.Manager,'system',값과 형식 유지,조작,한국어·영어·일본어 전환 / ui
+v41 호환,dock body-font,dock-body-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,dock body-size,dock-body-size,i,13,org.gnome.shell.extensions.desktop-widgets,13,값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,Legacy custom dock size; Linux dock now owns sizing,dock-icon-size,i,44,org.gnome.shell.extensions.desktop-widgets,44,"v41 값 보존, 실제 값은 독 설정 사용",보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,Legacy custom dock edge; Linux dock now owns placement,dock-position,s,'bottom',org.gnome.shell.extensions.desktop-widgets,'bottom',"v41 값 보존, 실제 값은 독 설정 사용",보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,dock text-color,dock-text-color,s,'#ffffff',org.gnome.shell.extensions.desktop-widgets,'#ffffff',값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,dock title-font,dock-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,dock title-size,dock-title-size,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,dock width,dock-width,i,520,org.gnome.shell.extensions.desktop-widgets,520,값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+창 상태,Last manager page,last-page,s,'home',io.github.desktopwidgets.Manager,'widgets',Next에서 먼저 저장한 값 우선,자동,"창 상태 이전·유지 / profile_test, ui"
+공통 외관,공통 재질 사용,linked-appearance,as,"['calendar','todo','storage','network','weather','folders','topbar','dock','music']",신규,,재질이 공통값과 같은 요소만 연결,조작,"개별 재질 전환·기존 값 복귀 / ui, tour"
+공통 외관,공통 글자 설정 사용,linked-type,as,[],신규,,기존 개별 글꼴 유지,조작,일괄 연결·일부 분리 / ui
+창 상태,Maximized window,maximized,b,false,io.github.desktopwidgets.Manager,false,Next에서 먼저 저장한 값 우선,자동,"창 상태 이전·유지 / profile_test, ui"
+내부 상태,Committed data import,migration-id,s,'',신규,,"이전 대상 제외, 새 프로필에서 관리",관리,"이전·복원·프로필 복구 / migration, transfer, terminal"
+내부 상태,Owned Ptyxis theme settings and their original values,ptyxis-theme-backup,s,'{}',org.gnome.shell.extensions.desktop-widgets,'{}',"이전 대상 제외, 새 프로필에서 관리",관리,"이전·복원·프로필 복구 / migration, transfer, terminal"
+내부 상태,,terminal-dark-migrated,b,true,org.gnome.shell.extensions.desktop-widgets,false,"이전 대상 제외, 새 프로필에서 관리",관리,"이전·복원·프로필 복구 / migration, transfer, terminal"
+v41 호환,Light terminal background transparency percent,terminal-light-transparency,i,35,org.gnome.shell.extensions.desktop-widgets,35,"값 유지, 이전 시에만 참조",보존,별도 컨트롤 없음 / 형식 대조·가져오기
+내부 상태,Owned terminal color overrides and original values,terminal-theme-backup,s,'{}',org.gnome.shell.extensions.desktop-widgets,'{}',"이전 대상 제외, 새 프로필에서 관리",관리,"이전·복원·프로필 복구 / migration, transfer, terminal"
+v41 호환,Terminal color mode,terminal-theme-mode,s,'dark',org.gnome.shell.extensions.desktop-widgets,'inherit',다크 고정,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,To-do card background opacity,todo-opacity,d,0.82,org.gnome.shell.extensions.desktop-widgets,0.82,값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,topbar text-color,topbar-text-color,s,'#ffffff',org.gnome.shell.extensions.desktop-widgets,'#ffffff',값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,topbar title-font,topbar-title-font,s,'system',org.gnome.shell.extensions.desktop-widgets,'system',값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,topbar title-size,topbar-title-size,i,24,org.gnome.shell.extensions.desktop-widgets,24,값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+v41 호환,topbar width,topbar-width,i,560,org.gnome.shell.extensions.desktop-widgets,560,값과 형식 유지,보존,별도 컨트롤 없음 / 형식 대조·가져오기
+창 상태,Unmaximized window height,window-height,i,760,io.github.desktopwidgets.Manager,760,Next에서 먼저 저장한 값 우선,자동,"창 상태 이전·유지 / profile_test, ui"
+창 상태,Unmaximized window width,window-width,i,1120,io.github.desktopwidgets.Manager,1120,Next에서 먼저 저장한 값 우선,자동,"창 상태 이전·유지 / profile_test, ui"

@@ -1,0 +1,18 @@
+window.ptyxis-window .main-header-bar {
+  background-image: linear-gradient(160deg, rgba(209,227,255,%sky%), transparent 64%);
+  box-shadow: inset 0 1px 2px rgba(233,243,255,%rim%), inset 0 -1px 1px rgba(116,146,219,%base%);
+}
+window.ptyxis-window .main-header-bar windowcontrols button.maximize {
+  background-color: #57bb5b;
+}
+window.ptyxis-window .main-header-bar windowcontrols button {
+  background-image: linear-gradient(153deg, rgba(255,255,255,.52), rgba(255,255,255,0) 45%, rgba(255,255,255,0) 72%, rgba(255,255,255,.18));
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.32);
+  transition: box-shadow 190ms ease-out, background-color 140ms ease-out;
+}
+window.ptyxis-window .main-header-bar windowcontrols button:hover {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.65), 0 0 0 3px rgba(189,216,255,.28);
+}
+window.ptyxis-window .main-header-bar windowcontrols button:active {
+  box-shadow: inset 0 1px 4px rgba(17,26,58,.4);
+}

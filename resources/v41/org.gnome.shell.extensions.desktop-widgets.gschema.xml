@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.desktop-widgets" path="/org/gnome/shell/extensions/desktop-widgets/">
+<key name="terminal-dark-migrated" type="b"><default>false</default></key>
+    <key name="common-glass-radius" type="i"><default>18</default><range min="0" max="60"/></key>
+<key name="common-glass-tint" type="d"><default>0.15</default><range min="0" max="0.8"/></key>
+<key name="common-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+<key name="calendar-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+<key name="todo-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+<key name="storage-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+<key name="folders-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+<key name="network-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+<key name="weather-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+<key name="dock-transparency" type="i"><default>0</default><range min="0" max="100"/></key>
+    <key name="app-color-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="system"/><choice value="light"/><choice value="dark"/></choices><summary>Manager and preferences window brightness</summary></key>
+    <key name="terminal-style" type="s"><default>'classic'</default><choices><choice value="classic"/><choice value="liquid"/></choices><summary>Independent compact terminal material</summary></key>
+    <key name="theme-enabled" type="b"><default>true</default><summary>Enable all theme surfaces</summary></key>
+    <key name="theme-color-mode" type="s"><default>'system'</default><choices><choice value="system"/><choice value="light"/><choice value="dark"/></choices><summary>Appearance color mode</summary></key>
+    <key name="calendar-glass-refraction" type="i"><default>65</default><range min="0" max="100"/><summary>Liquid bevel strength</summary></key>
+    <key name="calendar-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>Appearance color mode</summary></key>
+    <key name="todo-glass-refraction" type="i"><default>65</default><range min="0" max="100"/><summary>Liquid bevel strength</summary></key>
+    <key name="todo-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>Appearance color mode</summary></key>
+    <key name="storage-glass-refraction" type="i"><default>65</default><range min="0" max="100"/><summary>Liquid bevel strength</summary></key>
+    <key name="storage-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>Appearance color mode</summary></key>
+    <key name="folders-glass-refraction" type="i"><default>65</default><range min="0" max="100"/><summary>Liquid bevel strength</summary></key>
+    <key name="folders-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>Appearance color mode</summary></key>
+    <key name="network-glass-refraction" type="i"><default>65</default><range min="0" max="100"/><summary>Liquid bevel strength</summary></key>
+    <key name="network-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>Appearance color mode</summary></key>
+    <key name="weather-glass-refraction" type="i"><default>65</default><range min="0" max="100"/><summary>Liquid bevel strength</summary></key>
+    <key name="weather-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>Appearance color mode</summary></key>
+    <key name="theme-style" type="s"><default>'classic'</default><choices><choice value="classic"/><choice value="liquid"/></choices><summary>Desktop Widgets visual theme</summary></key>
+    <key name="terminal-theme-enabled" type="b"><default>true</default><summary>Theme the default terminal profiles</summary></key>
+    <key name="terminal-theme-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>Terminal color mode</summary></key>
+    <key name="terminal-transparency" type="i"><default>18</default><range min="0" max="100"/><summary>Terminal background transparency percent</summary></key>
+    <key name="terminal-light-transparency" type="i"><default>35</default><range min="0" max="100"/><summary>Light terminal background transparency percent</summary></key>
+    <key name="terminal-header-transparency" type="i"><default>25</default><range min="0" max="100"/><summary>Terminal header background transparency percent</summary></key>
+    <key name="terminal-theme-backup" type="s"><default>'{}'</default><summary>Owned terminal color overrides and original values</summary></key>
+    <key name="ptyxis-theme-backup" type="s"><default>'{}'</default><summary>Owned Ptyxis theme settings and their original values</summary></key>
+    <key name="calendar-visible" type="b">
+      <default>true</default>
+      <summary>Show Calendar</summary>
+    </key>
+    <key name="todo-visible" type="b">
+      <default>true</default>
+      <summary>Show To-do</summary>
+    </key>
+    <key name="music-visible" type="b">
+      <default>false</default>
+      <summary>Show Music</summary>
+    </key>
+    <key name="positions" type="s">
+      <default>'{}'</default>
+      <summary>Independent widget positions</summary>
+      <description>JSON widget position records managed by the position manager.</description>
+    </key>
+    <key name="drag-hold-ms" type="i">
+      <range min="200" max="1200"/>
+      <default>400</default>
+      <summary>Long press duration in milliseconds</summary>
+    </key>
+    <key name="widget-scale" type="d">
+      <range min="0.6" max="2.0"/>
+      <default>1.0</default>
+      <summary>Widget scale</summary>
+    </key>
+    <key name="calendar-text-color" type="s">
+      <default>'auto'</default>
+      <summary>Calendar text color</summary>
+    </key>
+    <key name="calendar-highlight-today" type="b">
+      <default>true</default>
+      <summary>Highlight today in Calendar</summary>
+    </key>
+    <key name="calendar-week-start" type="i">
+      <range min="0" max="1"/>
+      <default>0</default>
+      <summary>Start weeks on Sunday or Monday</summary>
+      <description>0 is Sunday and 1 is Monday.</description>
+    </key>
+    <key name="todo-opacity" type="d">
+      <range min="0.2" max="1.0"/>
+      <default>0.82</default>
+      <summary>To-do card background opacity</summary>
+    </key>
+    <key name="todo-width" type="i">
+      <range min="240" max="600"/>
+      <default>320</default>
+      <summary>To-do card width in logical pixels</summary>
+    </key>
+    <key name="todo-animation-ms" type="i">
+      <range min="0" max="500"/>
+      <default>180</default>
+      <summary>Completion animation duration in milliseconds</summary>
+    </key>
+    <key name="wallpaper-mode" type="s">
+      <choices>
+        <choice value="off"/>
+        <choice value="image"/>
+        <choice value="live"/>
+      </choices>
+      <default>'off'</default>
+      <summary>Wallpaper mode</summary>
+    </key>
+    <key name="wallpaper-uri" type="s">
+      <default>''</default>
+      <summary>Local wallpaper file URI</summary>
+    </key>
+    <key name="wallpaper-fallback-uri" type="s">
+      <default>''</default>
+      <summary>Local static fallback image URI</summary>
+    </key>
+    <key name="wallpaper-scaling" type="s">
+      <choices>
+        <choice value="cover"/>
+        <choice value="contain"/>
+        <choice value="stretch"/>
+      </choices>
+      <default>'cover'</default>
+      <summary>Wallpaper scaling mode</summary>
+    </key>
+    <key name="wallpaper-muted" type="b">
+      <default>true</default>
+      <summary>Mute wallpaper audio</summary>
+    </key>
+    <key name="wallpaper-loop" type="b">
+      <default>true</default>
+      <summary>Loop wallpaper playback</summary>
+    </key>
+    <key name="wallpaper-pause-battery" type="b">
+      <default>true</default>
+      <summary>Pause live wallpaper on battery power</summary>
+    </key>
+    <key name="wallpaper-pause-fullscreen" type="b">
+      <default>true</default>
+      <summary>Pause live wallpaper when a fullscreen window is present</summary>
+    </key>
+    <key name="wallpaper-fps" type="i">
+      <range min="1" max="30"/>
+      <default>15</default>
+      <summary>Live wallpaper maximum frame rate</summary>
+    </key>
+    <key name="wallpaper-max-width" type="i">
+      <range min="320" max="1920"/>
+      <default>960</default>
+      <summary>Live wallpaper maximum decoded frame width</summary>
+    </key>
+    <key name="glass-quality" type="s"><default>'balanced'</default><choices><choice value="balanced"/><choice value="power-saving"/></choices><summary>glass quality</summary></key>
+    <key name="calendar-glass-tint" type="d"><default>0.16</default><range min="0.0" max="0.8"/><summary>calendar glass tint</summary></key>
+    <key name="calendar-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>calendar glass blur</summary></key>
+    <key name="calendar-glass-radius" type="i"><default>28</default><range min="0" max="60"/><summary>calendar glass radius</summary></key>
+    <key name="calendar-title-font" type="s"><default>'system'</default><summary>calendar title font</summary></key>
+    <key name="calendar-body-font" type="s"><default>'system'</default><summary>calendar body font</summary></key>
+    <key name="calendar-title-size" type="i"><default>32</default><range min="16" max="64"/><summary>calendar title size</summary></key>
+    <key name="calendar-body-size" type="i"><default>14</default><range min="10" max="28"/><summary>calendar body size</summary></key>
+    <key name="todo-glass-tint" type="d"><default>0.16</default><range min="0.0" max="0.8"/><summary>todo glass tint</summary></key>
+    <key name="todo-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>todo glass blur</summary></key>
+    <key name="todo-glass-radius" type="i"><default>28</default><range min="0" max="60"/><summary>todo glass radius</summary></key>
+    <key name="todo-title-font" type="s"><default>'system'</default><summary>todo title font</summary></key>
+    <key name="todo-body-font" type="s"><default>'system'</default><summary>todo body font</summary></key>
+    <key name="todo-title-size" type="i"><default>32</default><range min="16" max="64"/><summary>todo title size</summary></key>
+    <key name="todo-body-size" type="i"><default>14</default><range min="10" max="28"/><summary>todo body size</summary></key>
+    <key name="calendar-width" type="i"><default>320</default><range min="280" max="600"/><summary>calendar width</summary></key>
+    <key name="todo-text-color" type="s"><default>'auto'</default><summary>todo text color</summary></key>
+    <key name="music-width" type="i"><default>460</default><range min="280" max="600"/><summary>music width</summary></key>
+    <key name="music-text-color" type="s"><default>'#ffffff'</default><summary>music text color</summary></key>
+    <key name="music-glass-tint" type="d"><default>0.16</default><range min="0.0" max="0.8"/><summary>music glass tint</summary></key>
+    <key name="music-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>music glass blur</summary></key>
+    <key name="music-glass-radius" type="i"><default>28</default><range min="0" max="60"/><summary>music glass radius</summary></key>
+    <key name="music-title-font" type="s"><default>'Sans'</default><summary>music title font</summary></key>
+    <key name="music-body-font" type="s"><default>'Sans'</default><summary>music body font</summary></key>
+    <key name="music-title-size" type="i"><default>32</default><range min="16" max="64"/><summary>music title size</summary></key>
+    <key name="music-body-size" type="i"><default>14</default><range min="10" max="28"/><summary>music body size</summary></key>
+    <key name="wallpaper-framing" type="s"><default>'{}'</default><summary>Per-monitor normalized wallpaper alignment</summary></key>
+    <key name="storage-visible" type="b"><default>false</default><summary>Show Storage</summary></key>
+    <key name="storage-width" type="i"><default>245</default><range min="240" max="800"/><summary>Storage card width (including existing wide layouts)</summary></key>
+    <key name="storage-text-color" type="s"><default>'auto'</default><summary>Storage text color</summary></key>
+    <key name="storage-glass-tint" type="d"><default>0.16</default><range min="0.0" max="0.8"/><summary>Storage glass tint</summary></key>
+    <key name="storage-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>Storage glass blur</summary></key>
+    <key name="storage-glass-radius" type="i"><default>25</default><range min="0" max="60"/><summary>Storage glass radius</summary></key>
+    <key name="storage-title-font" type="s"><default>'system'</default><summary>Storage title font</summary></key>
+    <key name="storage-body-font" type="s"><default>'system'</default><summary>Storage body font</summary></key>
+    <key name="storage-title-size" type="i"><default>24</default><range min="16" max="64"/><summary>Storage title size</summary></key>
+    <key name="storage-body-size" type="i"><default>13</default><range min="10" max="28"/><summary>Storage body size</summary></key>
+    <key name="storage-show-detail" type="b"><default>true</default><summary>Show selected partition details</summary></key>
+    <key name="storage-refresh-seconds" type="i"><default>1</default><range min="1" max="300"/><summary>Storage polling interval in seconds</summary></key>
+    <key name="folders-visible" type="b"><default>false</default><summary>folders-visible</summary></key>
+    <key name="folders-width" type="i"><default>245</default><range min="240" max="600"/><summary>folders-width</summary></key>
+    <key name="folders-text-color" type="s"><default>'auto'</default><summary>folders-text-color</summary></key>
+    <key name="folders-glass-tint" type="d"><default>0.16</default><range min="0.0" max="0.8"/><summary>folders-glass-tint</summary></key>
+    <key name="folders-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>folders-glass-blur</summary></key>
+    <key name="folders-glass-radius" type="i"><default>25</default><range min="0" max="60"/><summary>folders-glass-radius</summary></key>
+    <key name="folders-title-font" type="s"><default>'system'</default><summary>folders-title-font</summary></key>
+    <key name="folders-body-font" type="s"><default>'system'</default><summary>folders-body-font</summary></key>
+    <key name="folders-title-size" type="i"><default>24</default><range min="16" max="64"/><summary>folders-title-size</summary></key>
+    <key name="folders-body-size" type="i"><default>13</default><range min="10" max="28"/><summary>folders-body-size</summary></key>
+    <key name="network-visible" type="b"><default>false</default><summary>network-visible</summary></key>
+    <key name="network-width" type="i"><default>245</default><range min="240" max="600"/><summary>network-width</summary></key>
+    <key name="network-text-color" type="s"><default>'auto'</default><summary>network-text-color</summary></key>
+    <key name="network-glass-tint" type="d"><default>0.16</default><range min="0.0" max="0.8"/><summary>network-glass-tint</summary></key>
+    <key name="network-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>network-glass-blur</summary></key>
+    <key name="network-glass-radius" type="i"><default>25</default><range min="0" max="60"/><summary>network-glass-radius</summary></key>
+    <key name="network-title-font" type="s"><default>'system'</default><summary>network-title-font</summary></key>
+    <key name="network-body-font" type="s"><default>'system'</default><summary>network-body-font</summary></key>
+    <key name="network-title-size" type="i"><default>24</default><range min="16" max="64"/><summary>network-title-size</summary></key>
+    <key name="network-body-size" type="i"><default>13</default><range min="10" max="28"/><summary>network-body-size</summary></key>
+    <key name="weather-visible" type="b"><default>false</default><summary>weather-visible</summary></key>
+    <key name="weather-width" type="i"><default>245</default><range min="240" max="600"/><summary>weather-width</summary></key>
+    <key name="weather-text-color" type="s"><default>'auto'</default><summary>weather-text-color</summary></key>
+    <key name="weather-glass-tint" type="d"><default>0.16</default><range min="0.0" max="0.8"/><summary>weather-glass-tint</summary></key>
+    <key name="weather-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>weather-glass-blur</summary></key>
+    <key name="weather-glass-radius" type="i"><default>25</default><range min="0" max="60"/><summary>weather-glass-radius</summary></key>
+    <key name="weather-title-font" type="s"><default>'system'</default><summary>weather-title-font</summary></key>
+    <key name="weather-body-font" type="s"><default>'system'</default><summary>weather-body-font</summary></key>
+    <key name="weather-title-size" type="i"><default>24</default><range min="16" max="64"/><summary>weather-title-size</summary></key>
+    <key name="weather-body-size" type="i"><default>13</default><range min="10" max="28"/><summary>weather-body-size</summary></key>
+    <key name="folders-locations" type="s"><default>'[]'</default><summary>folders-locations</summary></key>
+    <key name="network-interface" type="s"><default>'auto'</default><summary>network-interface</summary></key>
+    <key name="network-show-graph" type="b"><default>true</default><summary>network-show-graph</summary></key>
+    <key name="network-refresh-seconds" type="i"><default>2</default><range min="1" max="10"/><summary>network-refresh-seconds</summary></key>
+    <key name="weather-location" type="s"><default>'{}'</default><summary>weather-location</summary></key>
+    <key name="weather-temperature-unit" type="s"><default>'celsius'</default><choices><choice value="celsius"/><choice value="fahrenheit"/></choices><summary>weather-temperature-unit</summary></key>
+    <key name="weather-show-hourly" type="b"><default>true</default><summary>weather-show-hourly</summary></key>
+    <key name="weather-show-rain" type="b"><default>true</default><summary>weather-show-rain</summary></key>
+    <key name="weather-refresh-minutes" type="i"><default>30</default><range min="15" max="120"/><summary>weather-refresh-minutes</summary></key>
+    <key name="topbar-visible" type="b"><default>false</default><summary>topbar visible</summary></key>
+    <key name="topbar-width" type="i"><default>560</default><range min="240" max="1400"/><summary>topbar width</summary></key>
+    <key name="topbar-menu-transparency" type="i"><default>0</default><range min="0" max="100"/><summary>Additional menu material transparency</summary></key>
+    <key name="topbar-notification-transparency" type="i"><default>0</default><range min="0" max="100"/><summary>Additional notification material transparency</summary></key>
+    <key name="topbar-dialog-transparency" type="i"><default>0</default><range min="0" max="100"/><summary>Additional dialog material transparency</summary></key>
+    <key name="topbar-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>topbar mode</summary></key>
+    <key name="topbar-text-color" type="s"><default>'#ffffff'</default><summary>topbar text-color</summary></key>
+    <key name="topbar-glass-tint" type="d"><default>0.16</default><range min="0" max="0.8"/><summary>topbar glass-tint</summary></key>
+    <key name="topbar-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>topbar glass-blur</summary></key>
+    <key name="topbar-glass-radius" type="i"><default>24</default><range min="0" max="60"/><summary>topbar glass-radius</summary></key>
+    <key name="topbar-title-font" type="s"><default>'system'</default><summary>topbar title-font</summary></key>
+    <key name="topbar-body-font" type="s"><default>'system'</default><summary>topbar body-font</summary></key>
+    <key name="topbar-title-size" type="i"><default>24</default><range min="16" max="64"/><summary>topbar title-size</summary></key>
+    <key name="topbar-body-size" type="i"><default>13</default><range min="10" max="28"/><summary>topbar body-size</summary></key>
+    <key name="dock-visible" type="b"><default>false</default><summary>dock visible</summary></key>
+    <key name="dock-width" type="i"><default>520</default><range min="240" max="1400"/><summary>dock width</summary></key>
+    <key name="dock-menu-transparency" type="i"><default>0</default><range min="0" max="100"/><summary>Additional dock menu and tooltip transparency</summary></key>
+    <key name="dock-mode" type="s"><default>'inherit'</default><choices><choice value="inherit"/><choice value="light"/><choice value="dark"/></choices><summary>dock mode</summary></key>
+    <key name="dock-text-color" type="s"><default>'#ffffff'</default><summary>dock text-color</summary></key>
+    <key name="dock-glass-tint" type="d"><default>0.16</default><range min="0" max="0.8"/><summary>dock glass-tint</summary></key>
+    <key name="dock-glass-blur" type="i"><default>24</default><range min="0" max="60"/><summary>dock glass-blur</summary></key>
+    <key name="dock-glass-radius" type="i"><default>24</default><range min="0" max="60"/><summary>dock glass-radius</summary></key>
+    <key name="dock-title-font" type="s"><default>'system'</default><summary>dock title-font</summary></key>
+    <key name="dock-body-font" type="s"><default>'system'</default><summary>dock body-font</summary></key>
+    <key name="dock-title-size" type="i"><default>24</default><range min="16" max="64"/><summary>dock title-size</summary></key>
+    <key name="dock-body-size" type="i"><default>13</default><range min="10" max="28"/><summary>dock body-size</summary></key>
+    <key name="topbar-show-codex" type="b"><default>false</default><summary>Show Codex weekly quota remaining</summary></key>
+    <key name="topbar-show-cpu" type="b"><default>true</default><summary>Show CPU</summary></key>
+    <key name="topbar-show-ram" type="b"><default>true</default><summary>Show RAM</summary></key>
+    <key name="topbar-show-gpu" type="b"><default>true</default><summary>Show GPU</summary></key>
+    <key name="topbar-show-vram" type="b"><default>true</default><summary>Show VRAM</summary></key>
+    <key name="topbar-transparency" type="i"><default>0</default><range min="0" max="100"/><summary>Additional top bar background transparency; foreground stays opaque</summary></key>
+    <key name="topbar-height" type="i"><default>28</default><range min="24" max="36"/><summary>topbar-height</summary></key>
+    <key name="dock-icon-size" type="i"><default>44</default><range min="24" max="64"/><summary>Legacy custom dock size; Linux dock now owns sizing</summary></key>
+    <key name="dock-position" type="s"><default>'bottom'</default><choices><choice value="bottom"/><choice value="right"/><choice value="left"/></choices><summary>Legacy custom dock edge; Linux dock now owns placement</summary></key>
+  </schema>
+</schemalist>

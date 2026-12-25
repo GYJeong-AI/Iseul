@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="io.github.desktopwidgets.Manager" path="/io/github/desktopwidgets/manager/">
+    <key name="ui-language" type="s"><default>'system'</default><choices><choice value="system"/><choice value="ko"/><choice value="en"/><choice value="ja"/></choices><summary>App and preferences language</summary></key>
+    <key name="window-width" type="i"><default>1120</default><range min="480" max="7680"/><summary>Unmaximized window width</summary></key>
+    <key name="window-height" type="i"><default>760</default><range min="360" max="4320"/><summary>Unmaximized window height</summary></key>
+    <key name="maximized" type="b"><default>false</default><summary>Maximized window</summary></key>
+    <key name="last-page" type="s"><default>'widgets'</default><summary>Last manager page</summary></key>
+    <key name="reduce-effects" type="b"><default>false</default><summary>Reduce manager decoration</summary></key>
+  </schema>
+</schemalist>

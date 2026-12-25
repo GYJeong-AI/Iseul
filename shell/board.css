@@ -1,0 +1,81 @@
+.dwn-card { background-color: transparent; }
+.dwn-row { spacing: 6px; }
+.dwn-list { spacing: 3px; }
+.dwn-title { letter-spacing: -0.25px; }
+.dwn-title:focus, .dwn-selection:focus, .dwn-input:focus, .dwn-control:focus {
+    box-shadow: inset 0 0 0 2px rgba(48,142,251,.96);
+    border-radius: 10px;
+}
+.dwn-control {
+    padding: 6px;
+    border-radius: 99px;
+    background-color: rgba(255,255,255,.13);
+    transition-duration: 130ms;
+}
+.dwn-control:hover, .dwn-selection:hover { background-color: rgba(255,255,255,.32); }
+.dwn-control:active, .dwn-control:checked, .dwn-selection:active { background-color: rgba(66,155,246,.40); }
+.dwn-selection { text-align: left; padding: 5px 8px; border-radius: 10px; }
+.dwn-task { padding: 3px; background-color: rgba(255,255,255,.11); border-radius: 13px; }
+.dwn-input { padding: 6px; border-radius: 12px; background-color: rgba(255,255,255,.23); }
+.dwn-control.dwn-danger { background-color: #cb3846; color: #fff; }
+.dwn-date { text-align: center; font-feature-settings: "tnum"; }
+.dwn-week { font-weight: bold; }
+.dwn-today { background-color: #2474df; color: white; border-radius: 22px; font-weight: bold; }
+.dwn-liquid .dwn-today { background-color: #449cea; color: #05182b; }
+.dwn-liquid .dwn-title:focus, .dwn-liquid .dwn-selection:focus,
+.dwn-liquid .dwn-input:focus, .dwn-liquid .dwn-control:focus {
+    box-shadow: inset 0 0 0 2px #449cea;
+}
+.dwn-number { font-size: 1.4em; font-weight: 600; }
+.dwn-hour { spacing: 3px; }
+.dwn-rate { font-size: 1.1em; font-weight: 600; }
+.dwn-muted { font-size: .94em; }
+.dwn-metrics { spacing: 10px; }
+.dwn-surface:dragging .dwn-title { color: #2184ed; }
+#panel.dwn-panel .panel-button { border-radius: 16px; transition-duration: 135ms; }
+#panel.dwn-panel .panel-button:active { background-color: rgba(112,160,239,.32); }
+.dwn-control.dwn-properties { background-color: transparent; }
+.dwn-control.dwn-properties:hover, .dwn-control.dwn-properties:focus { background-color: rgba(255,255,255,.27); }
+.dwn-control.dwn-properties:active { background-color: rgba(72,141,235,.34); }
+
+/* Maintain a dark substrate under light glyphs in all action states. */
+.dwn-night .dwn-task { background-color: rgba(6,15,28,.14); }
+.dwn-night .dwn-input { background-color: rgba(6,15,28,.34); color: #f7faff; }
+.dwn-night .dwn-control, .dwn-night .dwn-control.dwn-properties { background-color: rgba(10,22,42,.15); }
+.dwn-night .dwn-control:hover, .dwn-night .dwn-control:focus,
+.dwn-night .dwn-selection:hover { background-color: rgba(18,46,83,.40); }
+.dwn-night .dwn-selection:active, .dwn-night .dwn-control:active,
+.dwn-night .dwn-control:checked { background-color: rgba(25,80,161,.63); }
+.dwn-night .dwn-control.dwn-danger { background-color: #b72939; color: white; }
+.dwn-liquid .dwn-control:checked, .dwn-liquid .dwn-control:active,
+.dwn-liquid .dwn-selection:active { background-color:#449cea; color:#05182b; }
+.dwn-liquid .dwn-control.dwn-danger:active { background-color:#b72939; color:white; }
+.dwn-liquid .dwn-control:checked:focus, .dwn-liquid .dwn-control:active:focus,
+.dwn-liquid .dwn-selection:active:focus { box-shadow:inset 0 0 0 2px #05182b; }
+.dwn-liquid.dwn-surface:dragging .dwn-title { color: #449cea; }
+.dwn-metrics StLabel { font-feature-settings: "tnum"; }
+.dwn-page { text-align: center; font-feature-settings: "tnum"; }
+
+/* A task has a single hit-tested row. There is no second badge behind
+ * its check mark or the label. Editing exposes one destructive control. */
+.dwn-todo .dwn-task { spacing: 0; transition-duration: 115ms; }
+.dwn-todo .dwn-task:hover { background-color: rgba(255,255,255,.17); }
+.dwn-night .dwn-todo .dwn-task:hover { background-color: rgba(6,15,28,.27); }
+.dwn-todo .dwn-task .dwn-control,
+.dwn-todo .dwn-task .dwn-selection,
+.dwn-todo .dwn-task-editor .dwn-control { background-color: transparent; border-radius: 8px; }
+.dwn-todo .dwn-task .dwn-selection { padding: 5px 6px; }
+.dwn-todo .dwn-task .dwn-control { padding: 6px 7px; }
+.dwn-todo .dwn-task .dwn-control:active, .dwn-todo .dwn-task-editor .dwn-control:hover,
+.dwn-todo .dwn-task .dwn-selection:active { background-color: rgba(68,156,234,.22); }
+.dwn-todo .dwn-task-editor { spacing: 2px; }
+.dwn-todo .dwn-task-editor .dwn-control.dwn-danger { background-color: #b1293f; color: white; }
+.dwn-todo .dwn-task-editor .dwn-control.dwn-danger:hover { background-color: #991e33; }
+.dwn-todo .dwn-control.dwn-properties { background-color: transparent; }
+.dwn-todo .dwn-control.dwn-properties:hover { background-color: rgba(128,151,178,.24); }
+.dwn-liquid .dwn-todo .dwn-control.dwn-properties:checked,
+.dwn-liquid .dwn-todo .dwn-control.dwn-properties:active,
+.dwn-liquid .dwn-todo .dwn-task-editor .dwn-control:active,
+.dwn-liquid .dwn-todo .dwn-task .dwn-control:active,
+.dwn-liquid .dwn-todo .dwn-task .dwn-selection:active { background-color: #449cea; color: #05182b; }
+.dwn-liquid .dwn-todo .dwn-task-editor .dwn-control.dwn-danger:active { background-color: #861629; color:white; }

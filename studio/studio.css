@@ -1,0 +1,201 @@
+.dwn-list .nav-item { min-height: 34px; padding: 3px 11px; margin: 1px 0; border-radius: 10px; }
+.dwn-list row.nav-item:selected { background-color: alpha(@accent_bg_color, .15); color: @window_fg_color; }
+.dwn-list .nav-item:selected image { color: @accent_color; }
+.dwn-list .nav-label { min-height: 22px; padding: 4px 11px; background: none; }
+.dwn-list .nav-label:hover { background: none; }
+.segments { background-color: alpha(@window_fg_color,.07); border-radius: 12px; }
+.segments button { min-height: 27px; padding: 5px 12px; font-weight: 500; }
+.segments button:checked { color: @window_fg_color; background: transparent; font-weight: bold; }
+.segments button:hover { background-color: alpha(@window_fg_color,.04); }
+.segments button:active { background-color: alpha(@window_fg_color,.09); }
+.changed-setting { box-shadow: inset 3px 0 alpha(@accent_bg_color,.8); }
+.material-range trough { min-height: 5px; }
+.material-range highlight { min-height: 5px; }
+.scene { border-radius: 17px; box-shadow: 0 1px 3px rgba(18,38,61,.18); }
+
+.segments.tracking button, .segments.tracking button:hover, .segments.tracking button:active,
+.segments.tracking button:checked { background: transparent; box-shadow: none; transition: none; }
+.segments button:focus-visible { outline: 2px solid @accent_color; outline-offset: -3px; }
+.scene:focus-visible { outline: 2px solid @accent_color; outline-offset: 2px; }
+
+/* GTK owns the foreground colours and accessibility states. Only the glass
+ * material changes the backing plates. Never composite the window below GTK. */
+.dwn-liquid .dwn-sidebar {
+  background-color: #eaf0f6;
+  background-image: linear-gradient(155deg, #f5f9fc 0%, #e8eff5 48%, #eaeef8 100%);
+}
+.dwn-liquid .dwn-details {
+  background-color: #f3f6f9;
+  background-image: linear-gradient(146deg,#fbfcfe 0%,#f2f6fa 54%,#eff3fa 100%);
+}
+.dwn-liquid.dwn-dark .dwn-sidebar {
+  background-color: #1b2026;
+  background-image: linear-gradient(160deg,#242c35,#1d232c 44%,#20212b);
+}
+.dwn-liquid.dwn-dark .dwn-details {
+  background-color: #191c22;
+  background-image: linear-gradient(145deg,#232932,#191d23 60%,#181b22);
+}
+.dwn-liquid .dwn-details .boxed-list {
+  background-color: rgba(255,255,255,.90);
+  box-shadow: 0 0 0 1px rgba(46,80,115,.08),
+              0 1px 2px rgba(25,52,88,.06), 0 5px 13px rgba(25,52,88,.04);
+  border-radius: 16px;
+}
+.dwn-liquid.dwn-dark .dwn-details .boxed-list {
+  background-color: rgba(53,60,71,.66);
+  box-shadow: 0 0 0 1px rgba(204,231,255,.06),
+              0 5px 14px rgba(0,0,0,.10);
+}
+.dwn-liquid .navigation-sidebar { padding: 4px 9px 12px; }
+.dwn-liquid .navigation-sidebar row:not(.nav-label) { border-radius: 13px; }
+.dwn-liquid .dwn-list row.nav-item:selected {
+  color: @window_fg_color;
+  background-color: rgba(255,255,255,.56);
+  background-image: linear-gradient(150deg,rgba(68,156,234,.09),rgba(68,156,234,.25));
+  box-shadow: 0 0 0 1px rgba(55,78,110,.07),
+              0 3px 9px rgba(38,59,107,.09);
+}
+.dwn-liquid.dwn-dark .dwn-list row.nav-item:selected {
+  background-color: rgba(242,251,255,.092);
+  background-image: linear-gradient(150deg,rgba(68,156,234,.08),rgba(68,156,234,.26));
+  box-shadow: 0 0 0 1px rgba(208,223,255,.075),
+              0 3px 10px rgba(0,0,0,.13);
+}
+.dwn-liquid .dwn-list row:selected label { font-weight: 600; }
+.dwn-liquid .dwn-sidebar searchentry { border-radius: 12px; }
+.dwn-liquid .segments {
+  background-color: alpha(@window_fg_color,.065);
+  box-shadow: inset 0 1px 2px rgba(20,30,56,.065), inset 0 -1px 0 rgba(255,255,255,.13);
+}
+.dwn-liquid .dwn-list row.nav-item:selected image { color: #449cea; }
+.dwn-liquid .segments button:checked { color: #05182b; }
+.dwn-liquid .segments button:checked:focus-visible { outline-color: #05182b; }
+.dwn-liquid .dwn-details .changed-setting { box-shadow: inset 3px 0 #449cea; }
+.dwn-liquid .segments button:focus-visible,
+.dwn-liquid switch:focus-visible,
+.dwn-liquid scale:focus-visible trough,
+.dwn-liquid .scene:focus-visible,
+.dwn-liquid .dwn-arrival.dwn-target,
+.dwn-liquid button:focus-visible, .dwn-liquid entry:focus-within,
+.dwn-liquid searchentry:focus-within { outline-color: #449cea; }
+.dwn-liquid selection { color: #05182b; background-color: #449cea; }
+.dwn-liquid .dwn-arrival.dwn-target { background-color: rgba(68,156,234,.14); }
+.dwn-liquid scale trough, .dwn-liquid scale highlight { min-height: 7px; border-radius: 99px; }
+.dwn-liquid scale highlight {
+  background: #449cea;
+  box-shadow: inset 0 -1px 1px rgba(24,97,181,.16);
+}
+.dwn-liquid scale slider, .dwn-liquid switch slider {
+  border-radius: 99px;
+  background: linear-gradient(145deg,rgba(255,255,255,.77),rgba(240,250,255,.17) 43%,rgba(226,242,255,.32) 78%,rgba(255,255,255,.79));
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.74), inset 0 0 3px rgba(80,142,201,.27),
+              0 0 0 1px rgba(26,72,118,.19), 0 2px 4px rgba(16,38,62,.20);
+}
+.dwn-liquid scale slider { min-width: 28px; min-height: 18px; margin: -6px; }
+.dwn-liquid scale:active slider, .dwn-liquid scale slider:active {
+  transform: scale(1.24,1.12);
+  background: linear-gradient(140deg,rgba(255,255,255,.68),rgba(247,252,255,.08) 53%,rgba(182,219,255,.25));
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.87), 0 0 0 1px rgba(26,123,232,.45),
+              0 3px 6px rgba(16,38,62,.23);
+}
+.dwn-liquid switch { border-radius: 99px; }
+.dwn-liquid switch:checked {
+  color: #0a381e;
+  background: #57bb5b;
+  box-shadow: inset 0 0 0 1px rgba(22,115,55,.21), inset 0 2px 4px rgba(255,255,255,.14);
+}
+.dwn-liquid switch:checked slider {
+  background: linear-gradient(142deg,rgba(247,255,249,.78),rgba(226,255,237,.17) 54%,rgba(228,253,245,.40));
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.79), inset 0 0 3px rgba(12,131,65,.26),
+              0 0 0 1px rgba(23,105,52,.25), 0 2px 4px rgba(12,55,29,.23);
+}
+.dwn-liquid switch:not(:checked) slider { background-color: rgba(252,254,255,.68); }
+.dwn-liquid switch:active slider { transform: scale(1.12,1.08); }
+.dwn-liquid.dwn-motion scale slider, .dwn-liquid.dwn-motion switch slider {
+  transition: transform 145ms ease-out, box-shadow 145ms ease-out;
+}
+.dwn-liquid:not(.dwn-motion) scale slider, .dwn-liquid:not(.dwn-motion) switch slider {
+  transition: none; transform: none;
+}
+.dwn-liquid check:checked, .dwn-liquid radio:checked, .dwn-liquid button.suggested-action {
+  color: #05182b; background-color: #449cea;
+  background-image: linear-gradient(165deg,rgba(255,255,255,.14),transparent 38%,transparent 72%,rgba(9,88,165,.11));
+  box-shadow: 0 1px 3px rgba(25,45,63,.12), inset 0 0 0 1px rgba(7,59,106,.11);
+}
+.dwn-liquid button.suggested-action { border-radius: 12px; }
+.dwn-liquid button.suggested-action:hover { box-shadow: 0 2px 6px rgba(17,83,152,.21), inset 0 0 0 1px rgba(255,255,255,.34); }
+.dwn-liquid button.suggested-action:active { box-shadow: inset 0 2px 4px rgba(16,38,62,.25); }
+.dwn-liquid button.suggested-action:focus-visible { outline-color: #05182b; outline-offset: -3px; }
+.dwn-liquid button.suggested-action:disabled { background-image: none; }
+.dwn-motion .dwn-list row.nav-item {
+  transition: background-color 125ms ease-out, box-shadow 180ms ease-out;
+}
+.dwn-liquid .dwn-list row.nav-item:active {
+  background-color: rgba(68,156,234,.18);
+  box-shadow: inset 0 2px 4px rgba(25,45,75,.065);
+}
+.dwn-narrow .segments button { padding: 5px 8px; }
+.dwn-hc .dwn-list row.nav-item:selected {
+  color: @window_fg_color; background-color: alpha(@window_fg_color,.16);
+  box-shadow: inset 0 0 0 2px @window_fg_color;
+}
+.dwn-hc .segments button:checked { box-shadow: inset 0 0 0 2px @window_fg_color; }
+.dwn-studio:not(.dwn-motion) .segments button,
+.dwn-studio:not(.dwn-motion) .dwn-list row.nav-item { transition: none; }
+
+/* Keyboard and search arrival. A separate outline leaves unsaved accents
+   intact and uses no layout space, including when text is scaled. */
+.dwn-motion .dwn-arrival { transition: background-color 180ms ease-out, outline-color 200ms ease-out; }
+.dwn-arrival.dwn-target {
+    background-color: alpha(@accent_bg_color,.125);
+    outline: 2px solid alpha(@accent_color,.84);
+    outline-offset: -2px;
+    border-radius: 10px;
+}
+.dwn-hc .dwn-arrival.dwn-target {
+    outline-color: @window_fg_color;
+    background-color: alpha(@window_fg_color,.14);
+}
+
+/* Firefox profile page. Native controls outside this illustrative toolbar. */
+.aurora-sample {
+  padding: 26px 28px 0;
+  border-radius: 18px;
+  background-image: linear-gradient(120deg, #435799, #78bcf1 42%, #cba3cc 64%, #f7d79d);
+}
+.aurora-frame {
+  color: #242429; border-radius: 15px 15px 0 0;
+  box-shadow: 0 2px 12px rgba(18, 30, 54, .22);
+}
+.aurora-tabs { padding: 6px 14px 5px 6px; background-color: #e9e9ed; }
+.aurora-tab { border-radius: 8px; background-color: #fff; padding: 6px 16px; }
+.aurora-dot { min-width: 12px; min-height: 12px; border-radius: 99px; }
+.aurora-dot.yellow { background-color: #febc2e; }
+.aurora-dot.green { background-color: #28c840; }
+.aurora-dot.red { background-color: #ff6058; }
+.aurora-toolbar { padding: 7px 13px 10px; background-color: #f6f6f8; }
+.aurora-location { color: #42434a; background-color: #fff; padding: 5px 10px; border-radius: 9px; }
+.aurora-frame.alpha .aurora-tabs { background-color: rgba(233,233,237,.90); }
+.aurora-frame.alpha .aurora-toolbar { background-color: rgba(246,246,248,.92); }
+.aurora-frame.glass .aurora-tabs { background-color: rgba(233,233,237,.64); }
+.aurora-frame.glass .aurora-toolbar { background-color: rgba(246,246,248,.76); }
+.dwn-dark .aurora-frame { color: #f1f1f4; }
+.dwn-dark .aurora-frame .aurora-tabs { background-color: #29292e; }
+.dwn-dark .aurora-frame .aurora-tab { background-color: #42424a; }
+.dwn-dark .aurora-frame .aurora-toolbar { background-color: #323238; }
+.dwn-dark .aurora-frame .aurora-location { color: #e4e4eb; background-color: #1e1e21; }
+.dwn-dark .aurora-frame.alpha .aurora-tabs { background-color: rgba(41,41,46,.9); }
+.dwn-dark .aurora-frame.alpha .aurora-toolbar { background-color: rgba(50,50,56,.92); }
+.dwn-dark .aurora-frame.glass .aurora-tabs { background-color: rgba(41,41,46,.64); }
+.dwn-dark .aurora-frame.glass .aurora-toolbar { background-color: rgba(50,50,56,.76); }
+
+/* Keep supporting text distinct at small sizes and in either brightness.
+   High-contrast mode and insensitive rows keep their native styling. */
+.dwn-liquid .dwn-details row:not(:disabled) label.subtitle,
+.dwn-liquid .dwn-details .header label.dimmed,
+.dwn-liquid .dwn-details .header label.dim-label,
+.dwn-liquid .dwn-sidebar .nav-label label {
+  color: @window_fg_color;
+  opacity: .77;
+}

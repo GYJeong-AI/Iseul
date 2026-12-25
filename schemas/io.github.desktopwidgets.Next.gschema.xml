@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<schemalist>
+  <schema id="io.github.desktopwidgets.Next" path="/io/github/desktopwidgets/next/">
+    <key name="window-width" type="i">
+      <default>1120</default>
+      <range min="480" max="7680" />
+      <summary>Unmaximized window width</summary>
+    </key>
+    <key name="window-height" type="i">
+      <default>760</default>
+      <range min="360" max="4320" />
+      <summary>Unmaximized window height</summary>
+    </key>
+    <key name="maximized" type="b">
+      <default>false</default>
+      <summary>Maximized window</summary>
+    </key>
+    <key name="last-page" type="s">
+      <default>'home'</default>
+      <summary>Last manager page</summary>
+    </key>
+  </schema>
+</schemalist>

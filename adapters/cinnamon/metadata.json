@@ -1,0 +1,8 @@
+{
+    "uuid":"desktop-widgets-next@local",
+    "name":"Iseul · Monitor",
+    "description":"CPU and memory usage from Iseul",
+    "icon":"utilities-system-monitor",
+    "prevent-decorations": false,
+    "max-instances":"1"
+}

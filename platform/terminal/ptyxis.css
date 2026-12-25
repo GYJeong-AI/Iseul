@@ -1,0 +1,38 @@
+window.ptyxis-window .main-header-bar {
+  min-height: 34px;
+  color: @dwn_ptyxis_foreground;
+  padding: 0 10px;
+  background: @dwn_ptyxis_header;
+  box-shadow: none;
+}
+
+window.ptyxis-window .main-header-bar windowtitle {
+  opacity: 0;
+}
+
+window.ptyxis-window .main-header-bar windowcontrols button {
+  min-width: 14px;
+  min-height: 14px;
+  padding: 0;
+  margin: 9px 4px;
+  border: 1px solid rgba(0, 0, 0, .08);
+  border-radius: 9999px;
+  background-image: none;
+  box-shadow: none;
+}
+
+window.ptyxis-window .main-header-bar windowcontrols button > image {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+  -gtk-icon-size: 1px;
+}
+
+window.ptyxis-window .main-header-bar windowcontrols button.minimize { background-color: #ffbd44; }
+window.ptyxis-window .main-header-bar windowcontrols button.maximize { background-color: #31c85a; }
+window.ptyxis-window .main-header-bar windowcontrols button.close { background-color: #ff615b; }
+window.ptyxis-window .main-header-bar windowcontrols button:hover {
+  box-shadow: 0 0 0 2px rgba(127, 127, 127, .32);
+}
