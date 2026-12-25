@@ -10,9 +10,9 @@ Put your calendar, tasks and weather right on your Linux desktop. Arrange seven 
 
 ## Install
 
-**Linux · GNOME Shell 46–51** · The prebuilt package requires x86-64 and glibc 2.39+. Tested configurations vary. Run these commands as your desktop user, without sudo.
+**Linux · GNOME Shell 46–51** · The prebuilt package requires x86-64 and glibc 2.39+. Run these commands as your desktop user, without sudo.
 
-**Before installing:** The prebuilt archive needs no compiler. It installs in one command if the required system libraries are present. `./manage.py doctor` checks them but does not install missing packages. Enable the GNOME extension separately. The GitHub source ZIP needs a build.
+**Before installing:** If you have the required libraries, one command installs the prebuilt package. `./manage.py doctor` checks them but does not install missing packages. Enable the GNOME extension separately. The GitHub source ZIP needs a build.
 
 ### 1. Download
 
@@ -22,7 +22,7 @@ Open [Releases](https://github.com/GYJeong-AI/Iseul/releases) and save **iseul-1
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-Continue only if the checksum says **OK**. Check the diagnostic output for missing dependencies.
+Once the archive passes the checksum check, extract it and check your system.
 
 ```sh
 tar -xf iseul-1.0.0-linux-x86_64.tar.xz
@@ -50,7 +50,7 @@ Captured in an isolated GNOME 50.1 session with sample data.
 
 ### 1. Classic and Liquid Glass
 
-Choose a material, then set the light or dark appearance separately. Preview the same layout before applying it.
+Compare both themes on the same layout. Either theme works in light or dark mode.
 
 | Classic | Liquid Glass |
 |:---:|:---:|
@@ -66,7 +66,7 @@ Pick from Calendar, Tasks, Weather, Storage, Favorites, Network and Music. Hold 
 
 ### 3. Live system stats
 
-Follow CPU, RAM, GPU and VRAM usage in the top bar. The network widget shows transfer rates. GPU readings depend on your hardware and driver.
+Track CPU, RAM, GPU and VRAM usage in the top bar. GPU readings depend on your hardware and driver. You can also show your remaining weekly GPT quota. This option is off by default. The 75% in the first screenshot is an example. The network widget shows transfer speeds.
 
 | Top bar settings | Network widget |
 |:---:|:---:|
@@ -74,7 +74,7 @@ Follow CPU, RAM, GPU and VRAM usage in the top bar. The network widget shows tra
 
 ### 4. Dock, quick settings and notifications
 
-Adjust the existing Ubuntu Dock or Dash to Dock. Carry the same theme into quick settings, the calendar and notification banners.
+Adjust the existing Ubuntu Dock or Dash to Dock. Iseul also applies your theme to quick settings, the calendar and notification banners.
 
 | Dock placement | Quick settings |
 |:---:|:---:|
@@ -138,7 +138,7 @@ python3 -B tools/build.py
 
 ## Privacy
 
-Weather sends place searches and coordinates to Open-Meteo. The optional weekly limit uses your local Codex login. Backups are unencrypted and may contain tasks and file paths. Keep them private. [Open-Meteo](https://open-meteo.com/en/terms)
+Weather sends place searches and coordinates to Open-Meteo. If you turn on the GPT quota display, Iseul checks your remaining allowance through your local Codex CLI session. Backups are unencrypted and may contain tasks and file paths. Keep them private. [Open-Meteo](https://open-meteo.com/en/terms)
 
 ---
 

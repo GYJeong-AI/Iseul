@@ -10,9 +10,9 @@
 
 ## 安装
 
-**Linux · GNOME Shell 46–51** · 预编译包需要 x86-64 和 glibc 2.39 或更高版本。各环境的测试范围不同。请使用普通用户运行以下命令，无需 sudo。
+**Linux · GNOME Shell 46–51** · 预编译包需要 x86-64 和 glibc 2.39 或更高版本。请使用普通用户运行以下命令，无需 sudo。
 
-**安装前请确认** · 预编译包无需编译。系统依赖齐全时，只需一条命令即可安装。`./manage.py doctor` 只检查依赖，缺少的包需要另行安装。安装后请手动启用 GNOME 扩展。GitHub 源码 ZIP 需要先构建。
+**安装前请确认** · 系统依赖齐全时，只需一条命令即可安装。`./manage.py doctor` 只检查依赖，缺少的包需要另行安装。安装后请手动启用 GNOME 扩展。GitHub 源码 ZIP 需要先构建。
 
 ### 1. 下载
 
@@ -22,7 +22,7 @@
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-仅在校验结果为 **OK** 时继续。请检查诊断结果中是否有缺失的依赖项。
+看到 **OK** 后，解压安装包并检查系统依赖。
 
 ```sh
 tar -xf iseul-1.0.0-linux-x86_64.tar.xz
@@ -46,7 +46,7 @@ cd iseul-1.0.0-linux-x86_64
 
 点击图片可查看原图。
 
-在隔离的 GNOME 50.1 环境中使用示例数据截取。
+以下截图来自独立的 GNOME 50.1 测试环境，使用的是示例数据。
 
 ### 1. 经典与液态玻璃
 
@@ -66,7 +66,7 @@ cd iseul-1.0.0-linux-x86_64
 
 ### 3. 实时系统监控
 
-在顶栏查看 CPU、RAM、GPU 和显存使用率，在网络小组件查看传输速度。GPU 数据取决于硬件和驱动支持。
+顶栏可显示 CPU、内存、GPU 和显存使用率。GPU 数据取决于硬件和驱动支持。你还可以开启 GPT 每周剩余额度显示。此功能默认关闭，首图中的 75% 为示例值。网络传输速度可在网络小组件中查看。
 
 | 顶栏设置 | 网络小组件 |
 |:---:|:---:|
@@ -138,10 +138,10 @@ python3 -B tools/build.py
 
 ## 隐私
 
-天气功能会将地点搜索词和坐标发送给 Open-Meteo。可选的每周额度功能使用本地 Codex 登录。备份未经加密，可能包含任务和文件路径，请勿公开。 [Open-Meteo](https://open-meteo.com/en/terms)
+天气功能会将地点搜索词和坐标发送给 Open-Meteo。开启 GPT 额度显示后，应用会通过已登录的 Codex CLI 查询剩余额度。备份未经加密，可能包含任务和文件路径，请勿公开。 [Open-Meteo](https://open-meteo.com/en/terms)
 
 ---
 
 韩文详细文档 · [使用指南](docs/guide.ko.md) · [安装](docs/install.md) · [兼容性](docs/compatibility.md) · [验证结果](docs/release.md)
 
-**Iseul 1.0.0** · [GPL-3.0-or-later](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+**Iseul 1.0.0** · [GPL-3.0-or-later](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)
